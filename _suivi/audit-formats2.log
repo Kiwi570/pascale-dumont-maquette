@@ -1,0 +1,13 @@
+… fichiers
+  fait en 0 s
+… mesures
+  17/78
+  43/78
+  65/78
+  fait en 105 s
+… mesures:balayage
+  fait en 19 s
+
+Échecs : 4 · À regarder : 12 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/tarifs-rendez-vous --seulement=fichiers,mesures
+Rapport : /home/claude/pascale-dumont-maquette/_audit/rapport/rapport.md (passe 20261201-170651-complet-cible-partiel)

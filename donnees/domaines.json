@@ -1,0 +1,11 @@
+[
+  { "id": "anxiete", "nom": "Anxiété", "texte": "Apprendre à repérer la montée de l’inquiétude et retrouver des appuis dans le corps." },
+  { "id": "stress", "nom": "Stress et émotions", "texte": "Relâcher les tensions et accueillir ses émotions sans se laisser déborder." },
+  { "id": "fatigue", "nom": "Fatigue, surmenage", "texte": "Faire une pause dans la surcharge mentale et récupérer de l’énergie." },
+  { "id": "sommeil", "nom": "Sommeil", "texte": "Préparer le corps et l’esprit à l’endormissement." },
+  { "id": "confiance", "nom": "Confiance en soi", "texte": "Développer l’estime de soi et oser à nouveau." },
+  { "id": "phobies", "nom": "Phobies, addictions", "texte": "Un accompagnement en complément de votre suivi médical." },
+  { "id": "alimentation", "nom": "Comportement alimentaire", "texte": "Retrouver une relation plus apaisée à l’alimentation, en complément d’un suivi médical." },
+  { "id": "preparation", "nom": "Préparation mentale", "texte": "Pour un examen, une compétition, une prise de parole ou un projet d’entreprise." },
+  { "id": "changements", "nom": "Changements de vie", "texte": "Deuil, déménagement, grossesse, séparation : traverser une étape." }
+]

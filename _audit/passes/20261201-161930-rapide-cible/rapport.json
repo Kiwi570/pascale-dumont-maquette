@@ -1,0 +1,1889 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/entreprises-fr.jpg",
+      "etape": "fichiers",
+      "page": "entreprises.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/accueil-fr.jpg",
+      "etape": "fichiers",
+      "page": "index.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/la-sophrologie-fr.jpg",
+      "etape": "fichiers",
+      "page": "la-sophrologie.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/qui-suis-je-fr.jpg",
+      "etape": "fichiers",
+      "page": "qui-suis-je.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/tarifs-rendez-vous-fr.jpg",
+      "etape": "fichiers",
+      "page": "tarifs-rendez-vous.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.entete-rangee > a.entete-logo > span.entete-nom > small « SOPHROLOGUE »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p.pied-nom:nth-of-type(1) > small « SOPHROLOGUE »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(1) « Respirer, »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(1) > span.hero-ligne.ouv-ligne « Respirer, »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(2) « se poser, »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(2) > span.hero-ligne.ouv-ligne « se poser, »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(3) « rendre possible. »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(3) > em.hero-ligne.ouv-ligne « rendre possible. »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(2) > span.hero-ligne.ouv-ligne « se poser, »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(1) > span.hero-ligne.ouv-ligne « Respirer, »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(3) > em.hero-ligne.ouv-ligne « rendre possible. »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.hero-texte:nth-of-type(1) > h1.hero-titre > span.ligne-masque:nth-of-type(2) > span.hero-ligne.ouv-ligne « se poser, »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.45:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#commencer > div.conteneur > div.tete-section > p.surtitre « COMMENCER »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.45:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#cabinet > div.cabinet-texte.conteneur:nth-of-type(2) > p.surtitre:nth-of-type(1) « LE CABINET »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#tarifs > div.conteneur.tarifs-grille > aside.avis > p.avis-detail:nth-of-type(1) « 47 avis sur Resalib, relevés en décembre 2026 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tarifs-grille > aside.avis > div.avis-note > strong « 5/5 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "#commencer > .conteneur > .tete-section > .surtitre ; .cabinet-texte > .surtitre",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.entete-rangee > a.entete-logo > span.entete-nom > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "844×390 normal",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p.pied-nom:nth-of-type(1) > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "844×390 normal",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.conteneur.introuvable-texte > h1 > span.ligne-masque « Respirez : cette page n’existe pas. »",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.introuvable-texte > h1 > span.ligne-masque > span.ouv-ligne « Respirez : cette page n’existe pas. »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "844×390 normal",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.entete-rangee > a.entete-logo > span.entete-nom > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p.pied-nom:nth-of-type(1) > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.conteneur.ouv-entreprise-contenu > div.ouv-entreprise-carte > h1 > span.ligne-masque « Prendre soin de ceux qui travaillent »",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.ouv-entreprise-carte > h1 > span.ligne-masque > span.ouv-ligne « Prendre soin de ceux qui travaillent »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.conteneur.ouv-entreprise-contenu > div.ouv-entreprise-carte > h1 > span.ligne-masque « Prendre soin de ceux qui travaillent »",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "h1 > span.ligne-masque > span.ouv-ligne > em « ceux qui travaillent »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.32:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ol.enjeux-liste.fx-fini > li:nth-of-type(1) > span.enjeu-n « 01 »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.32:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ol.enjeux-liste.fx-fini > li:nth-of-type(2) > span.enjeu-n « 02 »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.32:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ol.enjeux-liste.fx-fini > li:nth-of-type(3) > span.enjeu-n « 03 »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.32:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ol.enjeux-liste.fx-fini > li:nth-of-type(4) > span.enjeu-n « 04 »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.45:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#formats > div.conteneur > div.tete-section > p.surtitre « FORMATS »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.32:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ol.enjeux-liste > li:nth-of-type(1) > span.enjeu-n « 01 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.32:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ol.enjeux-liste > li:nth-of-type(2) > span.enjeu-n « 02 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.32:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ol.enjeux-liste > li:nth-of-type(3) > span.enjeu-n « 03 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.32:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ol.enjeux-liste > li:nth-of-type(4) > span.enjeu-n « 04 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "li:nth-child(1) > .enjeu-n ; li:nth-child(2) > .enjeu-n ; li:nth-child(3) > .enjeu-n",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.entete-rangee > a.entete-logo > span.entete-nom > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p.pied-nom:nth-of-type(1) > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.conteneur.ouv-sophro-contenu > h1.ouv-sophro-titre > span.ligne-masque « La science de l’esprit harmonieux »",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-sophro-contenu > h1.ouv-sophro-titre > span.ligne-masque > span.ouv-ligne « La science de l’esprit harmonieux »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.45:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#pour-qui > div.conteneur > div.tete-section > p.surtitre « POUR QUI »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.conteneur.ouv-sophro-contenu > h1.ouv-sophro-titre > span.ligne-masque « La science de l’esprit harmonieux »",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "h1.ouv-sophro-titre > span.ligne-masque > span.ouv-ligne > em « harmonieux »",
+      "lieux": [
+        "1366×768 normal",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.ouv-sophro-contenu > p.racines:nth-of-type(2) > span.racine:nth-of-type(1) > span.racine-sens:nth-of-type(2) « HARMONIEUX »",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-sophro-contenu > p.racines:nth-of-type(2) > span.racine:nth-of-type(1) > span.racine-mot:nth-of-type(1) « Sôs »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.ouv-sophro-contenu > p.racines:nth-of-type(2) > span.racine:nth-of-type(2) > span.racine-sens:nth-of-type(2) « ESPRIT »",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-sophro-contenu > p.racines:nth-of-type(2) > span.racine:nth-of-type(2) > span.racine-mot:nth-of-type(1) « Phren »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.ouv-sophro-contenu > p.racines:nth-of-type(2) > span.racine:nth-of-type(3) > span.racine-sens:nth-of-type(2) « SCIENCE »",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-sophro-contenu > p.racines:nth-of-type(2) > span.racine:nth-of-type(3) > span.racine-mot:nth-of-type(1) « Logos »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : titre hors de l’écran",
+      "detail": "haut 214 px, bas 283 px, zone 65–490 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.ouv-sophro-contenu > h1.ouv-sophro-titre « La science de l’esprit harmonieux »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.ouv-sophro-contenu > p.info-cle.ouv:nth-of-type(5) « Adultes, adolescents, enfants dès 6 ans · au cabin »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut « Illustration générée LA SOPHROLOGIE Sôs HARMONIEUX »",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.ouv-sophro-contenu > p.racines:nth-of-type(2) > span.racine:nth-of-type(3) > span.racine-mot:nth-of-type(1) « Logos »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "#pour-qui > .conteneur > .tete-section > .surtitre",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.49:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-sophro-contenu > p.ouv-sophro-texte.masque-ecran-tres-bas:nth-of-type(3) « Créée en 1960 par le neuropsychiatre Alfonso Cayce »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.entete-rangee > a.entete-logo > span.entete-nom > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p.pied-nom:nth-of-type(1) > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.conteneur.ouv-qui-tete:nth-of-type(1) > h1.titre-geant > span.ligne-masque « De la communication à l’écoute »",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-qui-tete:nth-of-type(1) > h1.titre-geant > span.ligne-masque > span.ouv-ligne « De la communication à l’écoute »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.conteneur.ouv-qui-tete:nth-of-type(1) > h1.titre-geant > span.ligne-masque « De la communication à l’écoute »",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "h1.titre-geant > span.ligne-masque > span.ouv-ligne > em « l’écoute »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.45:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#approche > div.conteneur > div.tete-section > p.surtitre:nth-of-type(1) « MON APPROCHE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.45:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#cabinet > div.conteneur.cabinet-qui-grille > div.cabinet-qui-texte > p.surtitre:nth-of-type(1) « MON CABINET »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "#approche > .conteneur > .tete-section > .surtitre ; .cabinet-qui-texte > .surtitre",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.entete-rangee > a.entete-logo > span.entete-nom > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.9 px",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p.pied-nom:nth-of-type(1) > small « SOPHROLOGUE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.conteneur.ouv-rdv-grille > div.ouv-rdv-texte > h1 > span.ligne-masque « Une heure pour vous »",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.ouv-rdv-texte > h1 > span.ligne-masque > span.ouv-ligne « Une heure pour vous »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.conteneur.ouv-rdv-grille > div.ouv-rdv-texte > h1 > span.ligne-masque « Une heure pour vous »",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "h1 > span.ligne-masque > span.ouv-ligne > em « pour vous »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.ouv-rdv-grille > div.ouv-rdv-texte > div.prix-geant > strong.ouv « 60 € »",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.ouv-rdv-texte > h1 > span.ligne-masque > span.ouv-ligne « Une heure pour vous »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.ouv-rdv-grille > div.ouv-rdv-texte > div.prix-geant > strong.ouv « 60 € »",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "h1 > span.ligne-masque > span.ouv-ligne > em « pour vous »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.conteneur.ouv-rdv-grille > div.ouv-rdv-texte > p.prix-texte.ouv:nth-of-type(2) « la séance individuelle adulte, au cabinet ou à dis »",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-rdv-grille > div.ouv-rdv-texte > div.prix-geant > strong.ouv « 60 € »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.45:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#tarifs > div.conteneur.tarifs-grille > div:nth-of-type(1) > p.surtitre « TOUS LES TARIFS »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.45:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#tarifs > div.conteneur.tarifs-grille > div.conditions:nth-of-type(2) > p.surtitre « BON À SAVOIR »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.45:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#contact > div.conteneur.contact-grille > div.contact-infos > p.surtitre:nth-of-type(1) « CONTACT »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.ouv-rdv-grille > div.ouv-rdv-texte > div.prix-geant > strong.ouv « 60 € »",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-rdv-grille > div.ouv-rdv-texte > h1 « Une heure pour vous »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".tarifs-grille > div:nth-child(1) > .surtitre ; .conditions > .surtitre ; .contact-infos > .surtitre",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "ses effets (etymologie) ne bougent pas, ou sont cachés à cette taille",
+      "etape": "mouvement",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut.ouv-sophro",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "entreprises.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "tarifs-rendez-vous.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : objet d’ouverture hors du premier écran",
+      "detail": "534 × 50 px visibles : l’intro et le voile s’ouvrent depuis le centre de l’écran à cette taille",
+      "etape": "grille",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-texte:nth-of-type(1) > p.surtitre.hero-sur:nth-of-type(1) « SOPHROLOGUE CERTIFIÉE RNCP · AMIENS SUD ET À DISTA »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#besoins > div.conteneur > div.tete-section > p.surtitre « CE QUI PEUT VOUS AMENER »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#citation > figure.media.citation-fond:nth-of-type(1) > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#approche > div.conteneur.principes-grille > div.principes-tete > p.surtitre:nth-of-type(1) « MON APPROCHE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#cabinet > div.cabinet-scene:nth-of-type(1) > figure.media.cabinet-fond:nth-of-type(1) > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#besoins « CE QUI PEUT VOUS AMENER Pour le quotidien comme po »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#commencer « COMMENCER Quatre façons de commencer Un appel déco »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#tarifs « TARIFS Des tarifs clairs Séance individuelle adult »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#appel « Un premier appel, offert Pour faire connaissance,  »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "bois-flotte (3/5, 47 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pascale-grille > figure.media.pascale-media > picture > img « Bois flotté posé contre un mur clair, dans la lumi »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#approche « MON APPROCHE Quatre principes, une même onde Je vo »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.introuvable-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#enjeux « VOS ENJEUX Quatre enjeux, une pratique 01 Réduire  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#formats « FORMATS Trois façons de travailler ensemble Accomp »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#devis « DEVIS Votre demande, en trois étapes Un devis pers »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#appel « Parlons de votre équipe Un devis personnalisé par  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-entreprise-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/entreprises",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-entreprise-contenu > div.ouv-entreprise-carte > p.surtitre.ouv:nth-of-type(1) « SOPHROLOGIE EN ENTREPRISE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#pour-qui « POUR QUI À chaque âge, sa séance Adultes Stress, a »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#domaines « POUR QUOI Ce que l’on peut travailler ensemble 1 R »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#appel « Un premier appel, offert Pour faire connaissance,  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-sophro-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-sophro-contenu > p.surtitre.ouv:nth-of-type(1) « LA SOPHROLOGIE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#techniques > div.conteneur > div.tete-section > p.surtitre « COMMENT ÇA MARCHE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.techniques-grille > li.technique:nth-of-type(1) > figure.media.technique-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.techniques-grille > li.technique:nth-of-type(2) > figure.media.technique-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.techniques-grille > li.technique:nth-of-type(3) > figure.media.technique-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.faq-grille > div.faq-tete:nth-of-type(1) > figure.media.faq-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#parcours « MON PARCOURS Un chemin vers plus de sens Une vingt »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#approche « MON APPROCHE Un accompagnement sur mesure Je cerne »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#appel « Un premier appel, offert Pour faire connaissance,  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-qui-bandeau.conteneur-large:nth-of-type(2) > figure.media.bandeau:nth-of-type(1) > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#parcours > div.conteneur.parcours-grille > div.tete-section:nth-of-type(1) > p.surtitre « MON PARCOURS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#approche > div.conteneur > div.tete-section > p.surtitre:nth-of-type(1) « MON APPROCHE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/qui-suis-je",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#formation > div.conteneur.formation-grille > div:nth-of-type(1) > p.surtitre « MA FORMATION »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#tarifs « TOUS LES TARIFS Séances et ateliers Séance individ »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#reserver « RÉSERVER Trois temps pour commencer Appelez, c’est »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-rdv-grille > div.ouv-rdv-texte > p.surtitre.ouv:nth-of-type(1) « TARIFS ET RENDEZ-VOUS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-rdv-grille > figure.media.ouv-rdv-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#tarifs > div.conteneur.tarifs-grille > div:nth-of-type(1) > p.surtitre « TOUS LES TARIFS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs-rendez-vous",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#tarifs > div.conteneur.tarifs-grille > div.conditions:nth-of-type(2) > p.surtitre « BON À SAVOIR »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "etymologie : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/la-sophrologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "p.racines",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "trace : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/tarifs-rendez-vous",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "svg",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 3,
+    "mesures": 36,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 4,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 5,
+    "parcours du projet": 1,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 8,
+    "souris immobile": 7,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 4 étape(s) notée(s), 36 min de travail pour 75 min de budget, 15 min d’attente de l’utilisateur.",
+    "Journal : « aperçu de l'accueil en films » 10 min pour 5 prévues.",
+    "Audit rapide : étapes lourdes sur /, /entreprises, /la-sophrologie, /qui-suis-je, /tarifs-rendez-vous.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture / (1366×768) : 2532 ms depuis le premier octet",
+    "Ouverture /entreprises (1366×768) : 2902 ms depuis le premier octet",
+    "Ouverture /la-sophrologie (1366×768) : 2528 ms depuis le premier octet",
+    "Ouverture /qui-suis-je (1366×768) : 2610 ms depuis le premier octet",
+    "Ouverture /tarifs-rendez-vous (1366×768) : 2895 ms depuis le premier octet",
+    "film de l'ouverture /tarifs-rendez-vous 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture / (390×844) : 2526 ms depuis le premier octet",
+    "Ouverture /entreprises (390×844) : 2890 ms depuis le premier octet",
+    "Ouverture /la-sophrologie (390×844) : 2524 ms depuis le premier octet",
+    "Ouverture /qui-suis-je (390×844) : 2583 ms depuis le premier octet",
+    "Ouverture /tarifs-rendez-vous (390×844) : 2899 ms depuis le premier octet",
+    "Bords de l’écran : 378 images d’intro, 19 de voile et 111 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /entreprises : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /la-sophrologie : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /qui-suis-je : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /tarifs-rendez-vous : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 379, tâche la plus longue 50 ms",
+    "Fluidité /entreprises 1366×768 (molette) : 0 % d'images lentes sur 225, tâche la plus longue 0 ms",
+    "Fluidité /la-sophrologie 1366×768 (molette) : 0 % d'images lentes sur 298, tâche la plus longue 0 ms",
+    "Fluidité /qui-suis-je 1366×768 (molette) : 0 % d'images lentes sur 237, tâche la plus longue 0 ms",
+    "Fluidité /tarifs-rendez-vous 1366×768 (molette) : 0 % d'images lentes sur 227, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1433, tâche la plus longue 0 ms",
+    "Fluidité /entreprises 390×844 (doigt) : 0 % d'images lentes sur 1342, tâche la plus longue 0 ms",
+    "Fluidité /la-sophrologie 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms",
+    "Fluidité /qui-suis-je 390×844 (doigt) : 0 % d'images lentes sur 1342, tâche la plus longue 0 ms",
+    "Fluidité /tarifs-rendez-vous 390×844 (doigt) : 0 % d'images lentes sur 1347, tâche la plus longue 0 ms",
+    "Vitesse / : 0.51 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /entreprises : 0.34 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /la-sophrologie : 0.43 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /qui-suis-je : 0.45 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /tarifs-rendez-vous : 0.36 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 5 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en vague"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

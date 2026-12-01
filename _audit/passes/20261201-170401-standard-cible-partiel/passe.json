@@ -1,0 +1,15 @@
+{
+ "id": "20261201-170401-standard-cible-partiel",
+ "date": "2026-12-01T17:04:58.311Z",
+ "niveau": "standard",
+ "pages": "/tarifs-rendez-vous,/qui-suis-je",
+ "etapes": [
+  "films"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 0,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

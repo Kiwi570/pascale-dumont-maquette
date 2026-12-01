@@ -1,0 +1,374 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "actionEntete": "Prendre rendez-vous",
+    "actionEnteteCourt": "Rendez-vous",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "suivre": "Suivre Pascale",
+    "retourHaut": "Retour en haut",
+    "mentions": "Mentions légales et politique de confidentialité : à compléter",
+    "maquette": "Maquette : les formulaires sont simulés, rien n’est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Sophrologue à Amiens",
+    "metier": "sophrologue",
+    "nouvelOnglet": "(nouvel onglet)",
+    "logoAccueil": "Pascale Dumont, sophrologue : accueil",
+    "medical": "La sophrologie ne remplace ni un avis ni un suivi médical : elle peut l’accompagner, en complément.",
+    "resalib": "Réserver sur Resalib",
+    "itineraire": "Itinéraire",
+    "deontologie": "Code de déontologie",
+    "envoiSimule": "Demande simulée : rien n’a été envoyé. Sur le site final, elle arrivera directement chez Pascale."
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Pascale Dumont, sophrologue certifiée à Amiens Sud",
+      "description": "Sophrologie à Amiens Sud et à distance pour adultes, adolescents et enfants dès 6 ans : stress, anxiété, sommeil, confiance en soi. Appel découverte offert.",
+      "nav": "Accueil",
+      "partageAlt": "Pascale Dumont, sophrologue à Amiens : portrait et gouttes de couleur",
+      "accroche": "Respirer, se poser, rendre possible."
+    },
+    "qui-suis-je": {
+      "titre": "Qui suis-je : Pascale Dumont, sophrologue",
+      "description": "Parcours, approche, formation et cabinet de Pascale Dumont, sophrologue certifiée RNCP à Amiens Sud.",
+      "nav": "Qui suis-je",
+      "partageAlt": "Pascale Dumont : de la communication à l’écoute",
+      "accroche": "De la communication à l’écoute"
+    },
+    "la-sophrologie": {
+      "titre": "La sophrologie : outils, publics et domaines",
+      "description": "Ce qu’est la sophrologie, ses trois outils, pour qui et pour quoi : stress, anxiété, sommeil, confiance, préparation mentale, changements de vie.",
+      "nav": "La sophrologie",
+      "partageAlt": "La sophrologie, science de l’esprit harmonieux",
+      "accroche": "La science de l’esprit harmonieux"
+    },
+    "entreprises": {
+      "titre": "Sophrologie en entreprise à Amiens : Pascale Dumont",
+      "description": "Séances individuelles et collectives pour la qualité de vie au travail : stress, risques psychosociaux, troubles musculo-squelettiques, performance. Devis sur demande.",
+      "nav": "Entreprises",
+      "partageAlt": "Sophrologie en entreprise : une salle prête pour une séance collective",
+      "accroche": "Prendre soin de ceux qui travaillent"
+    },
+    "tarifs-rendez-vous": {
+      "titre": "Tarifs et rendez-vous : Pascale Dumont, sophrologue",
+      "description": "Séance adulte 60 €, adolescent 55 €, enfant 50 €, collective 15 €. Réservation sur Resalib, appel découverte offert, cabinet à Amiens Sud.",
+      "nav": "Tarifs & rendez-vous",
+      "partageAlt": "Tarifs et rendez-vous chez Pascale Dumont, sophrologue",
+      "accroche": "Une heure pour vous, 60 €"
+    },
+    "404": {
+      "titre": "Page introuvable : Pascale Dumont, sophrologue",
+      "description": "Cette page n’existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Sophrologue certifiée RNCP · Amiens Sud et à distance",
+      "titre1": "Respirer,",
+      "titre2": "se poser,",
+      "titre3": "rendre possible.",
+      "texte": "J’accompagne adultes, adolescents et enfants dès 6 ans, au cabinet ou à distance, avec trois outils simples : la respiration, le relâchement et la visualisation.",
+      "info": "Appel découverte offert · séance adulte 60 € (1 h)",
+      "alt": "Portrait de Pascale Dumont, sophrologue, souriante"
+    },
+    "besoins": {
+      "surtitre": "Ce qui peut vous amener",
+      "titre": "Pour le quotidien comme pour les <em>passages difficiles</em>",
+      "texte": "Choisissez ce qui vous parle : la page La sophrologie vous en dit plus.",
+      "lien": "Tous les domaines"
+    },
+    "facons": {
+      "surtitre": "Commencer",
+      "titre": "Quatre façons de <em>commencer</em>",
+      "appelTitre": "Un appel découverte",
+      "appelTexte": "Offert, pour faire connaissance et voir si la sophrologie vous convient.",
+      "cabinetTitre": "Au cabinet",
+      "cabinetTexte": "À Amiens Sud, dans un cadre cocooning aux couleurs chaleureuses.",
+      "cabinetLien": "Voir le cabinet",
+      "distanceTitre": "À distance",
+      "distanceTexte": "Les mêmes séances, en vidéo, depuis chez vous.",
+      "distanceLien": "Réserver",
+      "entrepriseTitre": "En entreprise",
+      "entrepriseTexte": "Séances et ateliers pour la qualité de vie au travail.",
+      "entrepriseLien": "Pour les entreprises"
+    },
+    "citation": {
+      "texte": "Pour ce qui est de l’avenir, il ne s’agit pas de le prévoir mais de le rendre possible.",
+      "auteur": "Antoine de Saint-Exupéry",
+      "consigne": "Passez la souris sur l’eau",
+      "consigneTactile": "Touchez l’eau"
+    },
+    "principes": {
+      "surtitre": "Mon approche",
+      "titre": "Quatre principes, <em>une même onde</em>",
+      "texte": "Je vous accueille dans la bienveillance, le non-jugement et en toute confidentialité. Ces quatre principes de la sophrologie guident chaque séance.",
+      "lien": "Mon approche"
+    },
+    "pascale": {
+      "surtitre": "Qui suis-je",
+      "titre": "Vingt ans de communication, puis <em>l’écoute</em>",
+      "texte": "Après une vingtaine d’années dans la communication, Pascale a quitté un environnement où elle ne trouvait plus de sens. Son goût pour le développement personnel l’a menée à la sophrologie : certifiée en 2021, elle accompagne aujourd’hui particuliers et salariés.",
+      "texte2": "Elle pratique elle-même la méditation, le yoga et la sophrologie, et se ressource dans la nature.",
+      "lien": "Mon parcours",
+      "rncp": "Certification RNCP, niveau de qualification reconnu par l’État",
+      "css": "Membre de la Chambre Syndicale de la Sophrologie",
+      "altBois": "Bois flotté posé contre un mur clair, dans la lumière du cabinet"
+    },
+    "cabinet": {
+      "surtitre": "Le cabinet",
+      "titre": "Un cocon à <em>Amiens Sud</em>",
+      "texte": "Un cadre cocooning, aux couleurs chaleureuses, propice au bien-être et à la détente.",
+      "note": "Uniquement sur rendez-vous. Pas de salle d’attente ni de secrétariat : merci d’arriver à l’heure.",
+      "alt": "Le cabinet de Pascale Dumont : fauteuils, canapé couvert d’un plaid blanc, bibliothèque",
+      "altLin": "Un fauteuil couvert de lin et de laine dans la lumière du matin"
+    },
+    "tarifs": {
+      "surtitre": "Tarifs",
+      "titre": "Des tarifs <em>clairs</em>",
+      "annulation": "Toute séance annulée moins de 48 h avant est due.",
+      "paiement": "Chèque, espèces ou virement (avant ou pendant la première séance).",
+      "mutuelles": "33 mutuelles prennent en charge la sophrologie, selon Resalib : renseignez-vous auprès de la vôtre.",
+      "lien": "Tarifs et rendez-vous"
+    },
+    "avis": {
+      "note": "5/5",
+      "detail": "47 avis sur Resalib, relevés en décembre 2026",
+      "citation": "Pascale nous accueille dans un lieu chaleureux propice au lâcher prise et détente assurée.",
+      "auteur": "Aline Regnier, avis Google",
+      "lien": "Lire les avis sur Resalib"
+    },
+    "appel": {
+      "titre": "Un premier appel, <em>offert</em>",
+      "texte": "Pour faire connaissance, poser vos questions et voir ensemble si la sophrologie peut vous aider."
+    }
+  },
+  "qui": {
+    "ouverture": {
+      "surtitre": "Qui suis-je",
+      "titre": "De la communication à <em>l’écoute</em>",
+      "texte": "Pascale Dumont, sophrologue certifiée, vous reçoit à Amiens Sud et à distance.",
+      "info": "Certifiée RNCP · membre de la Chambre Syndicale de la Sophrologie",
+      "alt": "Portrait de Pascale Dumont",
+      "altBandeau": "Un rideau de lin soulevé par l’air du matin devant une fenêtre ouverte"
+    },
+    "parcours": {
+      "surtitre": "Mon parcours",
+      "titre": "Un chemin vers <em>plus de sens</em>",
+      "e1t": "Une vingtaine d’années",
+      "e1": "dans la communication, jusqu’à ne plus y trouver de sens.",
+      "e2t": "Le développement personnel",
+      "e2": "et l’envie de se sentir plus utile, de contribuer à un monde meilleur, la mènent à la sophrologie.",
+      "e3t": "2021",
+      "e3": "Sophrologue certifiée RNCP, elle ouvre son cabinet à Amiens Sud.",
+      "e4t": "Aujourd’hui",
+      "e4": "elle accompagne particuliers et salariés, au cabinet, à distance et en entreprise. Elle-même pratique la méditation, le yoga et la sophrologie."
+    },
+    "approche": {
+      "surtitre": "Mon approche",
+      "titre": "Un accompagnement <em>sur mesure</em>",
+      "texte": "Je cerne vos attentes et vos besoins pour vous proposer un accompagnement sur mesure, avec les outils qui vous rendront rapidement autonome.",
+      "v1": "Bienveillance",
+      "v2": "Non-jugement",
+      "v3": "Confidentialité",
+      "lien": "Les quatre principes de la sophrologie"
+    },
+    "formation": {
+      "surtitre": "Ma formation",
+      "titre": "Formée, et qui <em>continue</em> de se former",
+      "diplome": "Sophrologue certifiée",
+      "diplomeTexte": "Diplômée de l’Institut de Formation à la Sophrologie, à Paris. Certification RNCP (Registre national des certifications professionnelles), 2021.",
+      "specialisations": "Spécialisations",
+      "s1": "Nutrition, troubles du comportement alimentaire et gestion du poids, auprès du Dr Marie-Andrée Auquier, médecin, micronutritionniste et sophrologue",
+      "s2": "Addictions et sophrologie",
+      "s3": "Prévention des troubles musculo-squelettiques en entreprise",
+      "ecole": "Académie de Sophrologie, Paris",
+      "altRncp": "Logo RNCP, titulaire d’une certification",
+      "altCss": "Logo de la Chambre Syndicale de la Sophrologie"
+    },
+    "deontologie": {
+      "titre": "Un cadre <em>déontologique</em>",
+      "texte": "Membre de la Chambre Syndicale de la Sophrologie, Pascale respecte son code de déontologie et s’engage à se former régulièrement."
+    },
+    "cabinet": {
+      "surtitre": "Mon cabinet",
+      "titre": "Un lieu pour <em>déposer</em> ce qui pèse",
+      "texte": "Un cadre cocooning, aux couleurs chaleureuses, propice au bien-être et à la détente. Uniquement sur rendez-vous."
+    }
+  },
+  "sophro": {
+    "ouverture": {
+      "surtitre": "La sophrologie",
+      "r1": "Sôs",
+      "r1s": "harmonieux",
+      "r2": "Phren",
+      "r2s": "esprit",
+      "r3": "Logos",
+      "r3s": "science",
+      "titre": "La science de l’esprit <em>harmonieux</em>",
+      "texte": "Créée en 1960 par le neuropsychiatre Alfonso Caycedo, la sophrologie vise à détendre le corps, apaiser le mental, améliorer le bien-être, préserver la santé et développer ses capacités.",
+      "info": "Adultes, adolescents, enfants dès 6 ans · au cabinet ou à distance",
+      "alt": "Une goutte touche une eau calme et dessine des ondes"
+    },
+    "techniques": {
+      "surtitre": "Comment ça marche",
+      "titre": "Trois outils <em>simples</em>"
+    },
+    "publics": {
+      "surtitre": "Pour qui",
+      "titre": "À chaque âge, <em>sa séance</em>",
+      "adultes": "Adultes",
+      "adultesTexte": "Stress, anxiété, sommeil, confiance, préparation mentale, changements de vie.",
+      "ados": "Adolescents",
+      "adosTexte": "De 11 à 20 ans : examens, émotions, confiance en soi.",
+      "enfants": "Enfants",
+      "enfantsTexte": "De 6 à 10 ans, en séances plus courtes, adaptées à leur âge."
+    },
+    "domaines": {
+      "surtitre": "Pour quoi",
+      "titre": "Ce que l’on peut <em>travailler ensemble</em>",
+      "a1": "Répondre aux besoins urgents",
+      "a2": "Développer ses capacités",
+      "a3": "Accompagner le positif et le changement"
+    },
+    "faq": {
+      "surtitre": "Questions",
+      "titre": "Avant de <em>venir</em>",
+      "alt": "Une tasse de tisane fumante sur une serviette en lin"
+    }
+  },
+  "entreprises": {
+    "ouverture": {
+      "surtitre": "Sophrologie en entreprise",
+      "titre": "Prendre soin de <em>ceux qui travaillent</em>",
+      "texte": "Une solution pour améliorer la qualité de vie au travail de vos collaborateurs, en séances individuelles ou collectives.",
+      "action": "Demander un devis",
+      "info": "Groupes de 15 personnes au plus · séances d’une heure",
+      "alt": "Une salle de réunion lumineuse, chaises disposées en cercle"
+    },
+    "enjeux": {
+      "surtitre": "Vos enjeux",
+      "titre": "Quatre enjeux, <em>une pratique</em>",
+      "e1": "Réduire le stress",
+      "e2": "Prévenir les risques psychosociaux",
+      "e3": "Prévenir les troubles musculo-squelettiques",
+      "e4": "Développer les performances individuelles et collectives"
+    },
+    "formats": {
+      "surtitre": "Formats",
+      "titre": "Trois façons <em>de travailler ensemble</em>",
+      "benefices": "Avec une pratique régulière : un état de bien-être au quotidien, une meilleure qualité de vie au travail."
+    },
+    "devis": {
+      "surtitre": "Devis",
+      "titre": "Votre demande, <em>en trois étapes</em>",
+      "texte": "Un devis personnalisé, sans engagement. Étape 1 : le format ; étape 2 : votre équipe ; étape 3 : vos coordonnées.",
+      "etape": "Étape",
+      "sur": "sur 3",
+      "q1": "Quel format vous intéresse ?",
+      "f1": "Accompagnement individuel",
+      "f2": "Accompagnement collectif",
+      "f3": "Séances collectives",
+      "f4": "Atelier à thème (3 h)",
+      "f5": "Je ne sais pas encore",
+      "q2": "Votre équipe",
+      "effectif": "Nombre de personnes concernées",
+      "theme": "Thème principal",
+      "t1": "Stress",
+      "t2": "Risques psychosociaux",
+      "t3": "Troubles musculo-squelettiques",
+      "t4": "Performance et motivation",
+      "t5": "Autre",
+      "q3": "Vos coordonnées",
+      "entreprise": "Entreprise",
+      "nom": "Nom et prénom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "message": "Votre message (facultatif)",
+      "suivant": "Étape suivante",
+      "precedent": "Retour",
+      "envoyer": "Envoyer la demande",
+      "recap": "Votre demande",
+      "recapVide": "À choisir",
+      "personnes": "personnes",
+      "groupe": "Au-delà de 15 personnes, plusieurs groupes sont proposés.",
+      "donnees": "Vos coordonnées servent uniquement à répondre à votre demande. <a href=\"#pied\">Politique de confidentialité : à compléter</a>.",
+      "erreurFormat": "Choisissez un format pour continuer."
+    },
+    "appel": {
+      "titre": "Parlons de <em>votre équipe</em>",
+      "texte": "Un devis personnalisé par e-mail, ou un appel pour définir ensemble le format qui vous convient.",
+      "objet": "Demande de devis : sophrologie en entreprise",
+      "email": "Écrire à Pascale"
+    }
+  },
+  "rdv": {
+    "ouverture": {
+      "surtitre": "Tarifs et rendez-vous",
+      "titre": "Une heure <em>pour vous</em>",
+      "prix": "60 €",
+      "prixTexte": "la séance individuelle adulte, au cabinet ou à distance",
+      "info": "Appel découverte offert au 06 08 58 99 73",
+      "alt": "Une tasse de tisane fumante sur une serviette en lin"
+    },
+    "grille": {
+      "surtitre": "Tous les tarifs",
+      "titre": "Séances et <em>ateliers</em>"
+    },
+    "etapes": {
+      "surtitre": "Réserver",
+      "titre": "Trois temps <em>pour commencer</em>",
+      "e1t": "Appelez, c’est offert",
+      "e1": "Un appel découverte pour faire connaissance et poser vos questions.",
+      "e2t": "Choisissez votre créneau",
+      "e2": "Sur Resalib, en ligne, à toute heure.",
+      "e3t": "Venez, ou connectez-vous",
+      "e3": "Au cabinet d’Amiens Sud ou en vidéo, depuis chez vous."
+    },
+    "conditions": {
+      "surtitre": "Bon à savoir",
+      "titre": "Les <em>conditions</em>",
+      "c1t": "Annulation",
+      "c2t": "Paiement",
+      "c3t": "Mutuelles",
+      "c3": "La Sécurité sociale ne rembourse pas la sophrologie. Selon Resalib, 33 mutuelles la prennent en charge : renseignez-vous auprès de la vôtre.",
+      "c4t": "Sur place",
+      "c4": "Pas de salle d’attente ni de secrétariat : merci d’arriver à l’heure."
+    },
+    "contact": {
+      "surtitre": "Contact",
+      "titre": "Écrire à <em>Pascale</em>",
+      "texte": "Uniquement sur rendez-vous. Pour une question, laissez un message : Pascale vous rappelle.",
+      "nom": "Nom",
+      "prenom": "Prénom",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "sujet": "Votre demande",
+      "s1": "Une première séance",
+      "s2": "Une séance pour un enfant ou un adolescent",
+      "s3": "Une séance collective ou un atelier",
+      "s4": "Une demande d’entreprise",
+      "s5": "Autre",
+      "message": "Message",
+      "envoyer": "Envoyer",
+      "donnees": "Vos coordonnées servent uniquement à répondre à votre message. <a href=\"#pied\">Politique de confidentialité : à compléter</a>.",
+      "carte": "Plan indicatif : cabinet à Amiens Sud",
+      "carteSud": "Amiens Sud",
+      "titreCourt": "Écrire à Pascale",
+      "adresse": "Cabinet"
+    }
+  },
+  "introuvable": {
+    "titre": "Respirez : cette page <em>n’existe pas</em>.",
+    "texte": "Elle a peut-être changé d’adresse. Reprenons depuis l’accueil, tranquillement.",
+    "retour": "Retour à l’accueil",
+    "alt": "Un ponton en bois qui s’arrête au-dessus d’un lac dans la brume"
+  }
+}

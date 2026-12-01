@@ -1,0 +1,16 @@
+{
+ "id": "20261201-170651-complet-cible-partiel",
+ "date": "2026-12-01T17:08:56.215Z",
+ "niveau": "complet",
+ "pages": "/,/tarifs-rendez-vous",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 4,
+ "aRegarder": 12,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Directions · Pascale Dumont</title>
+<style>
+@font-face{font-family:IS;src:url(polices/instrument-serif-latin-400-normal.woff2)}
+@font-face{font-family:IS;font-style:italic;src:url(polices/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:Fig;src:url(polices/figtree-latin-wght-normal.woff2);font-weight:300 900}
+@font-face{font-family:Gloock;src:url(polices/gloock-latin-400-normal.woff2)}
+@font-face{font-family:Hank;src:url(polices/hanken-grotesk-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:Bric;src:url(polices/bricolage-grotesque-latin-standard-normal.woff2);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:Fam;src:url(polices/familjen-grotesk-latin-wght-normal.woff2);font-weight:400 700}
+*{box-sizing:border-box;margin:0}
+body{width:1440px;background:#2b2b2b;font-family:Fig,sans-serif;padding:24px;display:grid;gap:24px}
+.dir{display:grid;grid-template-columns:960px 1fr;border-radius:14px;overflow:hidden;background:#fff}
+.hero{height:540px;position:relative;overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;padding:0 56px;gap:36px}
+.nav{position:absolute;top:0;left:0;right:0;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;font-size:13px}
+.nav nav{display:flex;gap:20px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:600;font-size:14px}
+.info{padding:30px 32px;display:flex;flex-direction:column;gap:16px;font-size:14px;line-height:1.45;color:#222}
+.info h2{font-size:24px;font-family:Fig;font-weight:700}
+.info .reco{display:inline-block;background:#111;color:#fff;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:4px;width:max-content}
+.sw{display:flex;gap:8px}.sw div{flex:1;height:58px;border-radius:8px;font-size:10px;padding:6px;display:flex;align-items:flex-end;border:1px solid rgba(0,0,0,.08)}
+.info ul{padding-left:18px;display:grid;gap:5px}
+.lbl{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+/* A */
+.a .hero{background:#F4EEE6;color:#2F2B27}
+.a h1{font-family:IS;font-weight:400;font-size:84px;line-height:.98;letter-spacing:-.01em}
+.a h1 em{color:#C61C63}
+.a p{font-size:16px;line-height:1.55;margin:18px 0 22px;max-width:440px;color:#4a443e}
+.a .btn1{background:#C61C63;color:#fff}.a .btn2{border:1.5px solid #2F2B27;margin-left:8px}
+.a .goutte{width:330px;height:420px;justify-self:center;position:relative}
+.a .goutte img{width:100%;height:100%;object-fit:cover;clip-path:path('M165 0 C165 0 330 190 330 280 A165 140 0 0 1 0 280 C0 190 165 0 165 0Z');filter:sepia(.25)}
+.a .ring{position:absolute;border:1.5px solid #3E9D9D;border-radius:50%;opacity:.5}
+.a .mini{position:absolute;width:26px}
+.a .cle{font-size:13px;margin-top:16px;display:flex;gap:8px;align-items:center}
+/* B */
+.b .hero{background:#F6F1EA;color:#2E2723;grid-template-columns:.9fr 1.1fr}
+.b h1{font-family:Gloock;font-size:70px;line-height:1.02}
+.b h1 em{font-style:normal;color:#A3333D}
+.b p{font-family:Hank;font-size:16px;line-height:1.55;margin:18px 0 22px;max-width:430px;color:#4f463f}
+.b .btn1{background:#A3333D;color:#fff;font-family:Hank}.b .btn2{border:1.5px solid #2E2723;margin-left:8px;font-family:Hank}
+.b .arche{height:440px;width:340px;border-radius:170px 170px 18px 18px;overflow:hidden;justify-self:center;box-shadow:0 0 0 14px #E8DCCD}
+.b .arche img{width:100%;height:100%;object-fit:cover}
+.b .nav{font-family:Hank}
+/* C */
+.c .hero{background:linear-gradient(180deg,#1B2440 0%,#4b3a5c 46%,#E9A27A 78%,#F6D4B5 100%);color:#fff;grid-template-columns:1fr;text-align:center;justify-items:center}
+.c h1{font-family:Bric;font-weight:700;font-stretch:78%;font-size:96px;line-height:.92;text-transform:uppercase;letter-spacing:-.01em}
+.c h1 em{font-style:normal;color:#FFC48A}
+.c p{font-family:Fam;font-size:17px;line-height:1.5;margin:18px auto 22px;max-width:560px}
+.c .btn1{background:#E2793B;color:#1B2440;font-family:Fam}.c .btn2{border:1.5px solid #fff;margin-left:8px;font-family:Fam}
+.c .soleil{position:absolute;left:50%;bottom:-120px;width:260px;height:260px;margin-left:-130px;border-radius:50%;background:radial-gradient(circle,#FFE2B8 0%,#F6B26B 55%,rgba(246,178,107,0) 72%)}
+.c .nav{color:#fff;font-family:Fam}
+</style></head><body>
+
+<section class="dir a">
+  <div class="hero">
+    <div class="nav"><strong style="font-family:IS;font-size:20px;font-weight:400">Pascale Dumont <span style="color:#8a7f74">sophrologue</span></strong><nav><span>Qui suis-je</span><span>La sophrologie</span><span>Entreprises</span><span>Tarifs &amp; rendez-vous</span></nav><span class="btn btn1" style="padding:8px 14px;font-size:12px">Prendre rendez-vous</span></div>
+    <div>
+      <div class="lbl">Sophrologue certifiée RNCP · Amiens Sud et à distance</div>
+      <h1 style="margin-top:14px">Respirer,<br>se poser,<br><em>rendre possible.</em></h1>
+      <p>J'accompagne adultes, adolescents et enfants dès 6 ans, au cabinet ou à distance, avec la respiration, le relâchement et la visualisation.</p>
+      <span class="btn btn1">Prendre rendez-vous</span><span class="btn btn2">06 08 58 99 73</span>
+      <div class="cle"><svg width="10" height="13" viewBox="0 0 10 13"><path d="M5 0C5 0 10 6 10 8.5A5 4.5 0 0 1 0 8.5C0 6 5 0 5 0Z" fill="#3E9D9D"/></svg>Appel découverte offert · séance adulte 60 € (1 h)</div>
+    </div>
+    <div class="goutte">
+      <div class="ring" style="width:520px;height:120px;left:-95px;bottom:-40px"></div>
+      <div class="ring" style="width:380px;height:86px;left:-25px;bottom:-22px;opacity:.7"></div>
+      <img src="portrait.jpg" alt="">
+      <img class="mini" src="logo.png" style="top:-10px;right:-40px;width:60px" alt="">
+    </div>
+  </div>
+  <div class="info">
+    <span class="reco">Recommandée</span>
+    <h2>A · Les gouttes</h2>
+    <div>Les cinq gouttes de son logo deviennent l'idée du site : une goutte tombe à l'ouverture, ses ondes ouvrent la page ; le portrait de Pascale dans une forme de goutte ; les 4 principes de son approche en quatre gouttes dont les ondes se répondent (« une action positive en engendre d'autres »).</div>
+    <div class="sw"><div style="background:#F4EEE6">lin #F4EEE6</div><div style="background:#E6DBCD">sable #E6DBCD</div><div style="background:#3B3631;color:#fff">taupe #3B3631</div><div style="background:#C61C63;color:#fff">magenta #C61C63</div><div style="background:#3E9D9D;color:#fff">sarcelle #3E9D9D</div></div>
+    <div><b style="font-family:IS;font-size:22px;font-weight:400">Instrument Serif</b> pour les titres (mot en italique magenta) · <b>Figtree</b> pour le texte.</div>
+    <ul><li>Intro : la goutte magenta tombe, l'onde s'élargit et dévoile l'accueil.</li><li>Transition « vague » (bord ondulé) entre les pages.</li><li>Bande sombre de la citation de Saint-Exupéry : surface d'eau où l'on fait tomber des gouttes (souris ou doigt).</li><li>Proche par le niveau : Laure Polin, Nolanis (clair, net, soigné).</li></ul>
+  </div>
+</section>
+
+<section class="dir b">
+  <div class="hero">
+    <div class="nav"><strong style="font-family:Gloock;font-size:19px;font-weight:400">Pascale Dumont</strong><nav><span>Qui suis-je</span><span>La sophrologie</span><span>Entreprises</span><span>Tarifs</span></nav><span class="btn btn1" style="padding:8px 14px;font-size:12px">Prendre rendez-vous</span></div>
+    <div>
+      <div class="lbl" style="font-family:Hank">Le cabinet · Amiens Sud</div>
+      <h1 style="margin-top:14px">Un cocon pour <em>déposer</em> ce qui pèse.</h1>
+      <p>Sophrologue certifiée, je vous accueille dans la bienveillance, sans jugement et en toute confidentialité.</p>
+      <span class="btn btn1">Prendre rendez-vous</span><span class="btn btn2">Le cabinet</span>
+    </div>
+    <div class="arche"><img src="cabinet.jpg" alt=""></div>
+  </div>
+  <div class="info">
+    <h2>B · Le cocon</h2>
+    <div>Tirée de son cabinet : murs taupe, bois, plaid de laine blanche, coussins rouges. Les photos vivent dans des arches qui s'ouvrent comme une porte ; matières douces (laine, lin) générées pour les fonds.</div>
+    <div class="sw"><div style="background:#F6F1EA">laine #F6F1EA</div><div style="background:#E8DCCD">lin #E8DCCD</div><div style="background:#2E2723;color:#fff">brun #2E2723</div><div style="background:#A3333D;color:#fff">coussin #A3333D</div><div style="background:#C49A6C">bois #C49A6C</div></div>
+    <div><b style="font-family:Gloock;font-size:20px;font-weight:400">Gloock</b> pour les titres · <b style="font-family:Hank">Hanken Grotesk</b> pour le texte.</div>
+    <ul><li>Intro : la porte du cabinet s'entrouvre sur la page.</li><li>Transition « rideau ».</li><li>Arches qui « respirent » au défilement.</li><li>Plus intérieure et chaleureuse ; s'éloigne de son logo.</li></ul>
+  </div>
+</section>
+
+<section class="dir c">
+  <div class="hero">
+    <div class="nav"><strong style="font-family:Bric;font-size:18px;text-transform:uppercase;font-stretch:80%">Pascale Dumont</strong><nav><span>Qui suis-je</span><span>La sophrologie</span><span>Entreprises</span><span>Tarifs</span></nav><span class="btn btn1" style="padding:8px 14px;font-size:12px">Prendre rendez-vous</span></div>
+    <div style="position:relative;z-index:1">
+      <div class="lbl" style="font-family:Fam;opacity:.85">Sophrologue certifiée · Amiens Sud</div>
+      <h1 style="margin-top:14px">L'avenir,<br><em>rendez-le possible.</em></h1>
+      <p>D'après la phrase de Saint-Exupéry qui ouvre son site : la sophrologie pour avancer, à votre rythme.</p>
+      <span class="btn btn1">Prendre rendez-vous</span><span class="btn btn2">Ce que je propose</span>
+    </div>
+    <div class="soleil"></div>
+  </div>
+  <div class="info">
+    <h2>C · L'aube</h2>
+    <div>Sa citation de Saint-Exupéry en fil : la page passe de l'aube au plein jour au défilement, le soleil monte avec la lecture. Plus graphique et moderne, capitales serrées.</div>
+    <div class="sw"><div style="background:#1B2440;color:#fff">nuit #1B2440</div><div style="background:#F6D4B5">aube #F6D4B5</div><div style="background:#EEF1F2">ciel #EEF1F2</div><div style="background:#E2793B">soleil #E2793B</div></div>
+    <div><b style="font-family:Bric;font-stretch:80%;font-size:20px">BRICOLAGE GROTESQUE</b> pour les titres · <b style="font-family:Fam">Familjen Grotesk</b> pour le texte.</div>
+    <ul><li>Intro : le soleil se lève derrière le titre.</li><li>Ambiance qui change sur toute la page.</li><li>Ouverture sombre, sections claires.</li><li>Plus éloignée de ses vraies couleurs (logo, cabinet).</li></ul>
+  </div>
+</section>
+</body></html>

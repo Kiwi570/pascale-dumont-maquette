@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+import { demarrerServeur } from '../_audit/serveur.mjs';
+const srv = await demarrerServeur(process.cwd());
+const b = await chromium.launch();
+const [chemin, w, h, sel] = process.argv.slice(2);
+const p = await b.newPage({ viewport: { width: +w, height: +h }, isMobile: +w < 760, hasTouch: +w < 760 });
+await p.goto(srv.adresse + chemin); await p.waitForTimeout(3500);
+const r = await p.evaluate((sel) => [...document.querySelectorAll(sel)].map((el) => { const rg = document.createRange(); rg.selectNodeContents(el); const rr = rg.getBoundingClientRect(); const cs = getComputedStyle(el); return { t: el.textContent.trim().slice(0, 20), top: Math.round(rr.top), bot: Math.round(rr.bottom), h: Math.round(rr.height), fs: cs.fontSize, lh: cs.lineHeight, lines: rg.getClientRects().length }; }), sel);
+console.log(JSON.stringify(r, null, 0));
+await b.close(); await srv.fermer();

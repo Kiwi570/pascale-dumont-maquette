@@ -1,0 +1,959 @@
+{
+  "logo-gouttes": {
+    "nom": "logo-gouttes",
+    "source": "recu/site/pascale-dumont-recu/logo-clair.png",
+    "role": "logo",
+    "alt": "Pascale Dumont, sophrologue",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "9a9a7ef94867de07",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-gouttes-240.webp",
+      "logo-gouttes-480.webp"
+    ],
+    "poids": {
+      "logo-gouttes-240.webp": 9414,
+      "logo-gouttes-480.webp": 18516
+    },
+    "media": "c.media({ nom: 'logo-gouttes', alt: \"Pascale Dumont, sophrologue\", sizes: '240px' })"
+  },
+  "portrait-pascale": {
+    "nom": "portrait-pascale",
+    "source": "recu/site/pascale-dumont-recu/parcours.jpg",
+    "role": "galerie",
+    "alt": "Portrait de Pascale Dumont, sophrologue, souriante",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "383403a8ff5a4f15",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "51% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 16,
+      "top": 0,
+      "width": 1521,
+      "height": 1901,
+      "source": [
+        1537,
+        1901
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "portrait-pascale-480.webp",
+      "portrait-pascale-800.webp",
+      "portrait-pascale-1200.webp"
+    ],
+    "poids": {
+      "portrait-pascale-480.webp": 27330,
+      "portrait-pascale-800.webp": 56990,
+      "portrait-pascale-1200.webp": 95734
+    },
+    "media": "c.media({ nom: 'portrait-pascale', alt: \"Portrait de Pascale Dumont, sophrologue, souriante\", cadrage: '51% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "cabinet": {
+    "nom": "cabinet",
+    "source": "recu/site/pascale-dumont-recu/cabinet.jpg",
+    "role": "galerie",
+    "alt": "Le cabinet de Pascale Dumont à Amiens Sud : fauteuils, canapé couvert d'un plaid blanc, bibliothèque",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "207b57d333fe2b06",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "53% 55%",
+    "sujet": {
+      "x": 55.4,
+      "y": 53.2,
+      "l": 42.4,
+      "h": 35.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.78,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.67,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 216,
+      "top": 0,
+      "width": 864,
+      "height": 1080,
+      "source": [
+        1080,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 864 px après recadrage)"
+    ],
+    "fichiers": [
+      "cabinet-480.webp",
+      "cabinet-800.webp",
+      "cabinet-1080.webp"
+    ],
+    "poids": {
+      "cabinet-480.webp": 19204,
+      "cabinet-800.webp": 42110,
+      "cabinet-1080.webp": 60868
+    },
+    "media": "c.media({ nom: 'cabinet', alt: \"Le cabinet de Pascale Dumont à Amiens Sud : fauteuils, canapé couvert d'un plaid blanc, bibliothèque\", cadrage: '53% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "bois-flotte": {
+    "nom": "bois-flotte",
+    "source": "recu/site/pascale-dumont-recu/vous-etes-entreprise.jpg",
+    "role": "galerie",
+    "alt": "Bois flotté posé contre un mur clair, dans la lumière du cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "690f77c7d27d11a1",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 31.4,
+      "y": 4.8,
+      "l": 32.1,
+      "h": 49.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 307,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 1066 px après recadrage)"
+    ],
+    "fichiers": [
+      "bois-flotte-480.webp",
+      "bois-flotte-800.webp",
+      "bois-flotte-1200.webp"
+    ],
+    "poids": {
+      "bois-flotte-480.webp": 15590,
+      "bois-flotte-800.webp": 39642,
+      "bois-flotte-1200.webp": 78078
+    },
+    "media": "c.media({ nom: 'bois-flotte', alt: \"Bois flotté posé contre un mur clair, dans la lumière du cabinet\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/eau-goutte": {
+    "nom": "grok/eau-goutte",
+    "source": "recu/grok/eau-goutte.png",
+    "role": "section-fond",
+    "alt": "Une goutte touche une eau calme et dessine des ondes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "202f25a0c2a3b473",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "32% 87%"
+    },
+    "cadrage": "68% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 38.9,
+      "l": 100,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.9,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2560,
+      "height": 1440,
+      "source": [
+        2560,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/eau-goutte-640.webp",
+      "grok/eau-goutte-1280.webp",
+      "grok/eau-goutte-1920.webp",
+      "grok/eau-goutte-2560.webp",
+      "grok/eau-goutte-mobile-640.webp",
+      "grok/eau-goutte-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/eau-goutte-640.webp": 7304,
+      "grok/eau-goutte-1280.webp": 22462,
+      "grok/eau-goutte-1920.webp": 65710,
+      "grok/eau-goutte-2560.webp": 177550,
+      "grok/eau-goutte-mobile-640.webp": 11528,
+      "grok/eau-goutte-mobile-1080.webp": 43432
+    },
+    "media": "c.media({ nom: 'grok/eau-goutte', alt: \"Une goutte touche une eau calme et dessine des ondes\", cadrage: '68% 56%', cadrageMobile: '32% 87%', sizes: '100vw' })"
+  },
+  "grok/rideau-lin": {
+    "nom": "grok/rideau-lin",
+    "source": "recu/grok/rideau-lin.jpg",
+    "role": "section-fond",
+    "alt": "Un rideau de lin soulevé par l'air du matin devant une fenêtre ouverte",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "7460b065df7fb9b6",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "44% 56%"
+    },
+    "cadrage": "73% 52%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/rideau-lin-640.webp",
+      "grok/rideau-lin-1280.webp",
+      "grok/rideau-lin-1920.webp",
+      "grok/rideau-lin-2560.webp",
+      "grok/rideau-lin-mobile-640.webp",
+      "grok/rideau-lin-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/rideau-lin-640.webp": 14750,
+      "grok/rideau-lin-1280.webp": 51360,
+      "grok/rideau-lin-1920.webp": 93260,
+      "grok/rideau-lin-2560.webp": 136002,
+      "grok/rideau-lin-mobile-640.webp": 54000,
+      "grok/rideau-lin-mobile-1080.webp": 130046
+    },
+    "media": "c.media({ nom: 'grok/rideau-lin', alt: \"Un rideau de lin soulevé par l'air du matin devant une fenêtre ouverte\", cadrage: '73% 52%', cadrageMobile: '44% 56%', sizes: '100vw' })"
+  },
+  "grok/salle-entreprise": {
+    "nom": "grok/salle-entreprise",
+    "source": "recu/grok/salle-entreprise.jpg",
+    "role": "section-fond",
+    "alt": "Une salle de réunion lumineuse, chaises disposées en cercle pour une séance collective",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "48085e6c901a9f69",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "44% 62%"
+    },
+    "cadrage": "59% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/salle-entreprise-640.webp",
+      "grok/salle-entreprise-1280.webp",
+      "grok/salle-entreprise-1920.webp",
+      "grok/salle-entreprise-2560.webp",
+      "grok/salle-entreprise-mobile-640.webp",
+      "grok/salle-entreprise-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/salle-entreprise-640.webp": 18752,
+      "grok/salle-entreprise-1280.webp": 54798,
+      "grok/salle-entreprise-1920.webp": 96076,
+      "grok/salle-entreprise-2560.webp": 138568,
+      "grok/salle-entreprise-mobile-640.webp": 70142,
+      "grok/salle-entreprise-mobile-1080.webp": 171484
+    },
+    "media": "c.media({ nom: 'grok/salle-entreprise', alt: \"Une salle de réunion lumineuse, chaises disposées en cercle pour une séance collective\", cadrage: '59% 50%', cadrageMobile: '44% 62%', sizes: '100vw' })"
+  },
+  "grok/lin-lumiere": {
+    "nom": "grok/lin-lumiere",
+    "source": "recu/grok/lin-lumiere.jpg",
+    "role": "section-fond",
+    "alt": "Un fauteuil couvert de lin et de laine dans la lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b9de1dd5c2687dd5",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 62%"
+    },
+    "cadrage": "31% 62%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 62.5,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.84,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "droite",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/lin-lumiere-640.webp",
+      "grok/lin-lumiere-1280.webp",
+      "grok/lin-lumiere-1920.webp",
+      "grok/lin-lumiere-2560.webp",
+      "grok/lin-lumiere-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/lin-lumiere-640.webp": 11306,
+      "grok/lin-lumiere-1280.webp": 37762,
+      "grok/lin-lumiere-1920.webp": 70614,
+      "grok/lin-lumiere-2560.webp": 110394,
+      "grok/lin-lumiere-mobile-640.webp": 42358
+    },
+    "media": "c.media({ nom: 'grok/lin-lumiere', alt: \"Un fauteuil couvert de lin et de laine dans la lumière du matin\", cadrage: '31% 62%', cadrageMobile: '50% 62%', sizes: '100vw' })"
+  },
+  "grok/technique-souffle": {
+    "nom": "grok/technique-souffle",
+    "source": "recu/grok/technique-souffle.jpg",
+    "role": "vignette",
+    "alt": "Brume du matin au-dessus d'un canal calme bordé de roseaux",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "1b577239afa8e5d5",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 131,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/technique-souffle-640.webp",
+      "grok/technique-souffle-800.webp"
+    ],
+    "poids": {
+      "grok/technique-souffle-640.webp": 24680,
+      "grok/technique-souffle-800.webp": 37038
+    },
+    "media": "c.media({ nom: 'grok/technique-souffle', alt: \"Brume du matin au-dessus d'un canal calme bordé de roseaux\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/technique-relachement": {
+    "nom": "grok/technique-relachement",
+    "source": "recu/grok/technique-relachement.jpg",
+    "role": "vignette",
+    "alt": "Un plaid de laine qui glisse doucement d'un banc en bois clair",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c76aead9ca450ccd",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 165,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/technique-relachement-640.webp",
+      "grok/technique-relachement-800.webp"
+    ],
+    "poids": {
+      "grok/technique-relachement-640.webp": 29944,
+      "grok/technique-relachement-800.webp": 43558
+    },
+    "media": "c.media({ nom: 'grok/technique-relachement', alt: \"Un plaid de laine qui glisse doucement d'un banc en bois clair\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/technique-visualisation": {
+    "nom": "grok/technique-visualisation",
+    "source": "recu/grok/technique-visualisation.jpg",
+    "role": "vignette",
+    "alt": "Une barque en bois amarrée au bord d'un canal au lever du soleil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "6800e14bc1b178f0",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "47% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/technique-visualisation-640.webp",
+      "grok/technique-visualisation-800.webp"
+    ],
+    "poids": {
+      "grok/technique-visualisation-640.webp": 52762,
+      "grok/technique-visualisation-800.webp": 79822
+    },
+    "media": "c.media({ nom: 'grok/technique-visualisation', alt: \"Une barque en bois amarrée au bord d'un canal au lever du soleil\", cadrage: '47% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/tisane": {
+    "nom": "grok/tisane",
+    "source": "recu/grok/tisane.jpg",
+    "role": "galerie",
+    "alt": "Une tasse de tisane fumante sur une serviette en lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9dbac3e911f5d50e",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "66% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/tisane-1024.webp",
+      "grok/tisane-1168.webp",
+      "grok/tisane-1600.webp"
+    ],
+    "poids": {
+      "grok/tisane-1024.webp": 89836,
+      "grok/tisane-1168.webp": 108092,
+      "grok/tisane-1600.webp": 159628
+    },
+    "media": "c.media({ nom: 'grok/tisane', alt: \"Une tasse de tisane fumante sur une serviette en lin\", cadrage: '66% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/404-eau": {
+    "nom": "grok/404-eau",
+    "source": "recu/grok/404-eau.jpg",
+    "role": "404",
+    "alt": "Un ponton en bois qui s'arrête au-dessus d'un lac dans la brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "471cb85c9af6eb30",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "40% 88%"
+    },
+    "cadrage": "44% 90%",
+    "sujet": {
+      "x": 0,
+      "y": 72.7,
+      "l": 93.8,
+      "h": 22.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.94,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/404-eau-640.webp",
+      "grok/404-eau-1280.webp",
+      "grok/404-eau-1920.webp",
+      "grok/404-eau-mobile-640.webp",
+      "grok/404-eau-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/404-eau-640.webp": 7196,
+      "grok/404-eau-1280.webp": 24210,
+      "grok/404-eau-1920.webp": 46118,
+      "grok/404-eau-mobile-640.webp": 26134,
+      "grok/404-eau-mobile-1080.webp": 61270
+    },
+    "media": "c.media({ nom: 'grok/404-eau', alt: \"Un ponton en bois qui s'arrête au-dessus d'un lac dans la brume\", cadrage: '44% 90%', cadrageMobile: '40% 88%', sizes: '100vw' })"
+  }
+}

@@ -1,0 +1,181 @@
+[
+  {
+    "source": "recu/site/pascale-dumont-recu/logo-clair.png",
+    "nom": "logo-gouttes",
+    "role": "logo",
+    "alt": "Pascale Dumont, sophrologue"
+  },
+  {
+    "source": "recu/site/pascale-dumont-recu/parcours.jpg",
+    "nom": "portrait-pascale",
+    "role": "galerie",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "alt": "Portrait de Pascale Dumont, sophrologue, souriante",
+    "beaute": 4
+  },
+  {
+    "source": "recu/site/pascale-dumont-recu/cabinet.jpg",
+    "nom": "cabinet",
+    "role": "galerie",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1080
+    ],
+    "cadrage": [
+      62,
+      55
+    ],
+    "alt": "Le cabinet de Pascale Dumont à Amiens Sud : fauteuils, canapé couvert d'un plaid blanc, bibliothèque",
+    "beaute": 3
+  },
+  {
+    "source": "recu/site/pascale-dumont-recu/vous-etes-entreprise.jpg",
+    "nom": "bois-flotte",
+    "role": "galerie",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "cadrage": [
+      42,
+      50
+    ],
+    "alt": "Bois flotté posé contre un mur clair, dans la lumière du cabinet",
+    "beaute": 3
+  },
+  {
+    "source": "recu/grok/eau-goutte.png",
+    "source_mobile": "recu/grok/eau-goutte-mobile.jpg",
+    "nom": "grok/eau-goutte",
+    "role": "section-fond",
+    "mobile": true,
+    "zone_texte": "haut",
+    "beaute": 4,
+    "page": "Accueil et La sophrologie",
+    "emplacement": "fond de la citation et de l'ouverture de La sophrologie",
+    "priorite": "Indispensable",
+    "gabarit": "section-fond",
+    "consigne_scene": "A single clear drop of water just touching a perfectly still water surface, a few thin concentric ripples spreading outwards, the water reflects a soft linen-beige sky, extremely calm, shallow depth of field, large empty calm area for text",
+    "alt": "Une goutte touche une eau calme et dessine des ondes"
+  },
+  {
+    "source": "recu/grok/rideau-lin.jpg",
+    "source_mobile": "recu/grok/rideau-lin-mobile.jpg",
+    "nom": "grok/rideau-lin",
+    "role": "section-fond",
+    "mobile": true,
+    "zone_texte": "gauche",
+    "beaute": 5,
+    "page": "Qui suis-je",
+    "emplacement": "bandeau sous le titre d'ouverture",
+    "priorite": "Indispensable",
+    "gabarit": "scene-metier",
+    "consigne_scene": "A sheer natural linen curtain gently lifted by a breeze at an open window, warm morning light pouring onto a light oak floor, a simple wooden stool with a folded undyed wool throw, a small green plant, peaceful empty room",
+    "alt": "Un rideau de lin soulevé par l'air du matin devant une fenêtre ouverte"
+  },
+  {
+    "source": "recu/grok/salle-entreprise.jpg",
+    "source_mobile": "recu/grok/salle-entreprise-mobile.jpg",
+    "nom": "grok/salle-entreprise",
+    "role": "section-fond",
+    "mobile": true,
+    "zone_texte": "gauche",
+    "beaute": 4,
+    "page": "Entreprises",
+    "emplacement": "ouverture plein cadre",
+    "priorite": "Indispensable",
+    "gabarit": "scene-metier",
+    "consigne_scene": "A bright, calm meeting room in a modern office prepared for a relaxation session: about ten simple light wooden chairs arranged in a wide circle, large windows with soft morning light, green plants, pale walls, warm linen tones, nobody in the room",
+    "alt": "Une salle de réunion lumineuse, chaises disposées en cercle pour une séance collective"
+  },
+  {
+    "source": "recu/grok/lin-lumiere.jpg",
+    "nom": "grok/lin-lumiere",
+    "role": "section-fond",
+    "ratio": "16:9",
+    "zone_texte": "droite",
+    "beaute": 4,
+    "page": "Accueil",
+    "emplacement": "grande image de la section Le cabinet",
+    "priorite": "Indispensable",
+    "gabarit": "scene-metier",
+    "consigne_scene": "Close view of a soft armchair covered with a natural linen throw and a folded white wool blanket, a warm taupe wall behind, a single deep magenta cushion, a beam of soft morning light crossing the scene, light oak floor, cosy and quiet",
+    "alt": "Un fauteuil couvert de lin et de laine dans la lumière du matin"
+  },
+  {
+    "source": "recu/grok/technique-souffle.jpg",
+    "nom": "grok/technique-souffle",
+    "role": "vignette",
+    "ratio": "4:3",
+    "beaute": 5,
+    "page": "La sophrologie",
+    "emplacement": "carte Respiration et mouvements lents",
+    "priorite": "Conseillée",
+    "gabarit": "scene-metier",
+    "consigne_scene": "Morning mist rising slowly above a perfectly still canal lined with reeds and willow trees, soft pale light, a calm and breathing atmosphere, flat landscape",
+    "alt": "Brume du matin au-dessus d'un canal calme bordé de roseaux"
+  },
+  {
+    "source": "recu/grok/technique-relachement.jpg",
+    "nom": "grok/technique-relachement",
+    "role": "vignette",
+    "ratio": "4:3",
+    "beaute": 4,
+    "page": "La sophrologie",
+    "emplacement": "carte Contraction et relâchement",
+    "priorite": "Conseillée",
+    "gabarit": "scene-metier",
+    "consigne_scene": "A thick undyed wool blanket loosely draped and slowly sliding off the edge of a light oak bench, soft folds, warm side light, linen-beige background, tactile and relaxed",
+    "alt": "Un plaid de laine qui glisse doucement d'un banc en bois clair"
+  },
+  {
+    "source": "recu/grok/technique-visualisation.jpg",
+    "nom": "grok/technique-visualisation",
+    "role": "vignette",
+    "ratio": "4:3",
+    "beaute": 5,
+    "page": "La sophrologie",
+    "emplacement": "carte Visualisation d'images positives",
+    "priorite": "Conseillée",
+    "gabarit": "scene-metier",
+    "consigne_scene": "A small wooden rowing boat moored at the edge of a quiet garden canal at sunrise, wildflowers and vegetable gardens on the bank, golden light, reflection in the still water, hopeful and peaceful",
+    "alt": "Une barque en bois amarrée au bord d'un canal au lever du soleil"
+  },
+  {
+    "source": "recu/grok/tisane.jpg",
+    "nom": "grok/tisane",
+    "role": "galerie",
+    "ratio": "4:5",
+    "beaute": 4,
+    "page": "Tarifs et rendez-vous",
+    "emplacement": "image de l'ouverture, à côté des tarifs",
+    "priorite": "Conseillée",
+    "gabarit": "scene-metier",
+    "consigne_scene": "A handmade ceramic cup of herbal tea steaming gently on a linen napkin on a light oak side table, next to a small glass vase with one sprig of eucalyptus, soft morning window light, warm taupe wall",
+    "alt": "Une tasse de tisane fumante sur une serviette en lin"
+  },
+  {
+    "source": "recu/grok/404-eau.jpg",
+    "source_mobile": "recu/grok/404-eau-mobile.jpg",
+    "nom": "grok/404-eau",
+    "role": "404",
+    "mobile": true,
+    "zone_texte": "haut",
+    "beaute": 5,
+    "page": "404",
+    "emplacement": "image de la page introuvable",
+    "priorite": "Conseillée",
+    "gabarit": "404",
+    "consigne_scene": "A wooden jetty ending over a misty still lake at dawn, the far shore lost in the fog, soft pale light, a feeling of a quiet pause",
+    "alt": "Un ponton en bois qui s'arrête au-dessus d'un lac dans la brume"
+  }
+]

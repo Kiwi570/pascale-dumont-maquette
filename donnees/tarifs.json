@@ -1,0 +1,7 @@
+[
+  { "id": "adulte", "nom": "Séance individuelle adulte", "duree": "1 h", "prix": "60 €", "note": "Au cabinet ou à distance" },
+  { "id": "ado", "nom": "Séance individuelle adolescent", "duree": "1 h", "prix": "55 €", "note": "De 11 à 20 ans" },
+  { "id": "enfant", "nom": "Séance individuelle enfant", "duree": "45 min", "prix": "50 €", "note": "De 6 à 10 ans" },
+  { "id": "collective", "nom": "Séance collective", "duree": "1 h", "prix": "15 €", "note": "Par personne, de 3 à 5 personnes" },
+  { "id": "atelier", "nom": "Atelier à thème", "duree": "3 h", "prix": "Sur demande", "note": "Thème et date à définir ensemble" }
+]

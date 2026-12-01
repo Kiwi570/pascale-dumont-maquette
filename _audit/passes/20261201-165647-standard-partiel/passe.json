@@ -1,0 +1,16 @@
+{
+ "id": "20261201-165647-standard-partiel",
+ "date": "2026-12-01T16:59:08.431Z",
+ "niveau": "standard",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "films"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 2,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

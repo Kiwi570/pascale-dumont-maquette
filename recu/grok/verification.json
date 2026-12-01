@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-01T16:03:34.038Z",
+  "plan": "/home/claude/pascale-dumont-maquette/plan-images.json",
+  "attendus": 13,
+  "recus": 13,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "eau-goutte.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A single clear drop of water just touching a perfectly still water surface, a few thin concentric ripples spreading outwards, the water reflects a soft linen-beige sky, extremely calm, shallow depth of field, large empty calm area for text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "eau-goutte-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A single clear drop of water just touching a perfectly still water surface, a few thin concentric ripples spreading outwards, the water reflects a soft linen-beige sky, extremely calm, shallow depth of field, large empty calm area for text. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "rideau-lin.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A sheer natural linen curtain gently lifted by a breeze at an open window, warm morning light pouring onto a light oak floor, a simple wooden stool with a folded undyed wool throw, a small green plant, peaceful empty room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "rideau-lin-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A sheer natural linen curtain gently lifted by a breeze at an open window, warm morning light pouring onto a light oak floor, a simple wooden stool with a folded undyed wool throw, a small green plant, peaceful empty room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "salle-entreprise.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A bright, calm meeting room in a modern office prepared for a relaxation session: about ten simple light wooden chairs arranged in a wide circle, large windows with soft morning light, green plants, pale walls, warm linen tones, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "salle-entreprise-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A bright, calm meeting room in a modern office prepared for a relaxation session: about ten simple light wooden chairs arranged in a wide circle, large windows with soft morning light, green plants, pale walls, warm linen tones, nobody in the room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "lin-lumiere.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Close view of a soft armchair covered with a natural linen throw and a folded white wool blanket, a warm taupe wall behind, a single deep magenta cushion, a beam of soft morning light crossing the scene, light oak floor, cosy and quiet. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty area in the right third of the frame for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "404-eau-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A wooden jetty ending over a misty still lake at dawn, the far shore lost in the fog, soft pale light, a feeling of a quiet pause. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/eau-goutte",
+      "attendu": "eau-goutte.jpg",
+      "fichier": "eau-goutte.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A single clear drop of water just touching a perfectly still water surface, a few thin concentric ripples spreading outwards, the water reflects a soft linen-beige sky, extremely calm, shallow depth of field, large empty calm area for text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/eau-goutte",
+      "mobile": true,
+      "attendu": "eau-goutte-mobile.jpg",
+      "fichier": "eau-goutte-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A single clear drop of water just touching a perfectly still water surface, a few thin concentric ripples spreading outwards, the water reflects a soft linen-beige sky, extremely calm, shallow depth of field, large empty calm area for text. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/rideau-lin",
+      "attendu": "rideau-lin.jpg",
+      "fichier": "rideau-lin.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A sheer natural linen curtain gently lifted by a breeze at an open window, warm morning light pouring onto a light oak floor, a simple wooden stool with a folded undyed wool throw, a small green plant, peaceful empty room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/rideau-lin",
+      "mobile": true,
+      "attendu": "rideau-lin-mobile.jpg",
+      "fichier": "rideau-lin-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A sheer natural linen curtain gently lifted by a breeze at an open window, warm morning light pouring onto a light oak floor, a simple wooden stool with a folded undyed wool throw, a small green plant, peaceful empty room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/salle-entreprise",
+      "attendu": "salle-entreprise.jpg",
+      "fichier": "salle-entreprise.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A bright, calm meeting room in a modern office prepared for a relaxation session: about ten simple light wooden chairs arranged in a wide circle, large windows with soft morning light, green plants, pale walls, warm linen tones, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/salle-entreprise",
+      "mobile": true,
+      "attendu": "salle-entreprise-mobile.jpg",
+      "fichier": "salle-entreprise-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A bright, calm meeting room in a modern office prepared for a relaxation session: about ten simple light wooden chairs arranged in a wide circle, large windows with soft morning light, green plants, pale walls, warm linen tones, nobody in the room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/lin-lumiere",
+      "attendu": "lin-lumiere.jpg",
+      "fichier": "lin-lumiere.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Close view of a soft armchair covered with a natural linen throw and a folded white wool blanket, a warm taupe wall behind, a single deep magenta cushion, a beam of soft morning light crossing the scene, light oak floor, cosy and quiet. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty area in the right third of the frame for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/technique-souffle",
+      "attendu": "technique-souffle.jpg",
+      "fichier": "technique-souffle.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/technique-relachement",
+      "attendu": "technique-relachement.jpg",
+      "fichier": "technique-relachement.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/technique-visualisation",
+      "attendu": "technique-visualisation.jpg",
+      "fichier": "technique-visualisation.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/tisane",
+      "attendu": "tisane.jpg",
+      "fichier": "tisane.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/404-eau",
+      "attendu": "404-eau.jpg",
+      "fichier": "404-eau.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/404-eau",
+      "mobile": true,
+      "attendu": "404-eau-mobile.jpg",
+      "fichier": "404-eau-mobile.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A wooden jetty ending over a misty still lake at dawn, the far shore lost in the fog, soft pale light, a feeling of a quiet pause. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, serene, warm and hopeful mood, palette of warm linen beige, pale sand and soft taupe, with very small touches of deep magenta and teal, soft diffuse morning light, tactile natural linen, undyed wool, light oak wood and still water, set in a quiet northern European town on a calm morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

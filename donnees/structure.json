@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Pascale Dumont, sophrologue",
+  "url": "https://pascale-dumont-maquette.vercel.app/",
+  "telephone": "+33608589973",
+  "email": "pascaledumontsophrologue@gmail.com",
+  "address": { "@type": "PostalAddress", "streetAddress": "3 Allée des Accompagnements", "postalCode": "80000", "addressLocality": "Amiens", "addressCountry": "FR" },
+  "description": "Sophrologue certifiée RNCP à Amiens Sud : séances individuelles pour adultes, adolescents et enfants dès 6 ans, au cabinet ou à distance, et accompagnement des entreprises.",
+  "sameAs": ["https://instagram.com/pascaledumontsophrologue", "https://facebook.com/pascaledumontsophrologue", "https://www.linkedin.com/in/pascale-dumont-sophrologue/"],
+  "makesOffer": [
+    { "@type": "Offer", "name": "Séance individuelle adulte (1 h)", "price": "60", "priceCurrency": "EUR" },
+    { "@type": "Offer", "name": "Séance individuelle adolescent, 11 à 20 ans (1 h)", "price": "55", "priceCurrency": "EUR" },
+    { "@type": "Offer", "name": "Séance individuelle enfant, 6 à 10 ans (45 min)", "price": "50", "priceCurrency": "EUR" },
+    { "@type": "Offer", "name": "Séance collective, 3 à 5 personnes (1 h)", "price": "15", "priceCurrency": "EUR" }
+  ]
+}

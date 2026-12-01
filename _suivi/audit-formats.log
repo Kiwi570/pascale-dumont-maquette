@@ -1,0 +1,19 @@
+… mesures
+  15/234
+  39/234
+  67/234
+  90/234
+  119/234
+  137/234
+  163/234
+  190/234
+  211/234
+  fait en 296 s
+… mesures:balayage
+  fait en 47 s
+… ecran
+  fait en 14 s
+
+Échecs : 7 · À regarder : 28 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/tarifs-rendez-vous --seulement=fichiers,mesures
+Rapport : /home/claude/pascale-dumont-maquette/_audit/rapport/rapport.md (passe 20261201-165642-complet-partiel)

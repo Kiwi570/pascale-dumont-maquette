@@ -1,0 +1,8 @@
+… fichiers
+  fait en 0 s
+… films
+  fait en 140 s
+
+Échecs : 1 · À regarder : 2 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --seulement=fichiers,films
+Rapport : /home/claude/pascale-dumont-maquette/_audit/rapport/rapport.md (passe 20261201-165647-standard-partiel)

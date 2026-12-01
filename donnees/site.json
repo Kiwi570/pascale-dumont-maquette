@@ -1,0 +1,26 @@
+{
+  "nom": "Pascale Dumont",
+  "metier": "Sophrologue",
+  "adresse": "https://pascale-dumont-maquette.vercel.app",
+  "siteActuel": "www.pascaledumontsophrologue.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "qui-suis-je", "la-sophrologie", "entreprises", "tarifs-rendez-vous"],
+  "actionEntete": { "url": "https://www.resalib.fr/praticien/47064-pascale-dumont-sophrologue-amiens" },
+  "couleurs": { "fond": "#F4EEE6", "texte": "#2F2B27", "voile": "#3B3631", "ouverture": "#F4EEE6", "menu": "#F4EEE6", "theme": "#F4EEE6" },
+  "formeVoile": "vague",
+  "contact": {
+    "telephone": "06 08 58 99 73", "telephoneLien": "+33608589973",
+    "email": "pascaledumontsophrologue@gmail.com",
+    "adresse": "3 Allée des Accompagnements, 80000 Amiens",
+    "resalib": "https://www.resalib.fr/praticien/47064-pascale-dumont-sophrologue-amiens",
+    "itineraire": "https://www.google.com/maps/search/?api=1&query=3+All%C3%A9e+des+Accompagnements+80000+Amiens",
+    "instagram": "https://instagram.com/pascaledumontsophrologue",
+    "facebook": "https://facebook.com/pascaledumontsophrologue",
+    "linkedin": "https://www.linkedin.com/in/pascale-dumont-sophrologue/",
+    "deontologie": "https://www.chambre-syndicale-sophrologie.fr/deontologie-sophrologie/"
+  },
+  "polices": ["/assets/fonts/instrument-serif.woff2", "/assets/fonts/figtree.woff2"],
+  "imagePartage": "portrait-pascale-1200.webp",
+  "curseur": false
+}

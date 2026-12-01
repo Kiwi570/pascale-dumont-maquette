@@ -1,0 +1,3696 @@
+{
+  "dossier": "/Users/paul/Downloads/pascale-dumont-recu",
+  "date": "2026-12-01T15:43:36.923Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "logo-sombre-2.png",
+      "ecarter": "logo-sombre.png",
+      "type": "doublon",
+      "distance": 7,
+      "ressemblance": 1
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 682,
+      "hauteur": 929,
+      "ratio": "3:4",
+      "ratio_valeur": 0.734,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 36625,
+      "transparence": true,
+      "sujet": {
+        "x": 36.3,
+        "y": 4.2,
+        "l": 62.5,
+        "h": 76.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        42
+      ],
+      "cadrage_css": "59% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "gauche",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 13.6,
+        "bruit": 0.04,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0c0d9d464d6d089a",
+      "drapeaux": [
+        "logo",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 600,
+      "hauteur": 291,
+      "ratio": "2.06",
+      "ratio_valeur": 2.062,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 12363,
+      "transparence": false,
+      "sujet": {
+        "x": 24.5,
+        "y": 42.6,
+        "l": 61.8,
+        "h": 48.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        69
+      ],
+      "cadrage_css": "48% 69%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 73.7,
+        "bruit": 0.47,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Chambre · Syndicale de la · Sophrologie",
+        "blocs": 3,
+        "surface": 21.9,
+        "details": [
+          {
+            "texte": "Chambre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Syndicale de la",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Sophrologie",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "264e0e06161e9696",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 257,
+      "hauteur": 199,
+      "ratio": "1.29",
+      "ratio_valeur": 1.291,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 23096,
+      "transparence": true,
+      "sujet": {
+        "x": 3.3,
+        "y": 19,
+        "l": 74.8,
+        "h": 70,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        43
+      ],
+      "cadrage_css": "44% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 92.2,
+        "bruit": 0.36,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Titulaire d'une certification · RNCP · Viveau de · qualification · reconnu par l'etat.",
+        "blocs": 5,
+        "surface": 32.8,
+        "details": [
+          {
+            "texte": "Titulaire d'une certification",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RNCP",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Viveau de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "qualification",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "reconnu par l'etat.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "a2f27d6de2d6d2d0",
+      "doublon_de": {
+        "fichier": "logo-sombre-2.png",
+        "type": "doublon",
+        "distance": 7,
+        "ressemblance": 1
+      },
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "doublon de logo-sombre-2.png"
+      ]
+    },
+    {
+      "fichier": "logo-sombre-2.png",
+      "nom": "logo-sombre-2",
+      "drapeau": "logo",
+      "largeur": 330,
+      "hauteur": 256,
+      "ratio": "1.29",
+      "ratio_valeur": 1.289,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 12899,
+      "transparence": true,
+      "sujet": {
+        "x": 3.8,
+        "y": 23.1,
+        "l": 69.1,
+        "h": 65.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        47
+      ],
+      "cadrage_css": "44% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 105.1,
+        "bruit": 0.23,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Titulaire d'une certification · ORNCP · Niveau de · qualification · reconnu par l'état",
+        "blocs": 5,
+        "surface": 35.3,
+        "details": [
+          {
+            "texte": "Titulaire d'une certification",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ORNCP",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Niveau de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "qualification",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "reconnu par l'état",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "a2b37d65e2d6d3a0",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "vous-etes-entreprise.jpg",
+      "nom": "vous-etes-entreprise",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 277580,
+      "transparence": false,
+      "sujet": {
+        "x": 32.1,
+        "y": 4.8,
+        "l": 17.1,
+        "h": 49.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        34
+      ],
+      "cadrage_css": "43% 34%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.58,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 21.7,
+        "bruit": 0.73,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d0d8d0909194b4b2",
+      "drapeaux": [
+        "autre",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "antoine-saint-exupery.jpg",
+      "nom": "antoine-saint-exupery",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 401977,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 17.6,
+        "l": 38.2,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        34,
+        36
+      ],
+      "cadrage_css": "34% 36%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.73,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 35.2,
+        "bruit": 0.94,
+        "compression": 1.58,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "747af0a038203c7e",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "stress-anxiete-comprendre-leurs.jpg",
+      "nom": "stress-anxiete-comprendre-leurs",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1198,
+      "ratio": "1.67",
+      "ratio_valeur": 1.669,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 208480,
+      "transparence": false,
+      "sujet": {
+        "x": 8.7,
+        "y": 0,
+        "l": 57.9,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        38,
+        37
+      ],
+      "cadrage_css": "38% 37%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 13.9,
+        "bruit": 0.39,
+        "compression": 1.41,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "6f6f6d2d3d1dad8d",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "stress-comprendre-gerer-prevenir.jpg",
+      "nom": "stress-comprendre-gerer-prevenir",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 381454,
+      "transparence": false,
+      "sujet": {
+        "x": 24.1,
+        "y": 0,
+        "l": 47.8,
+        "h": 74.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        48,
+        32
+      ],
+      "cadrage_css": "48% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 20.8,
+        "bruit": 0.73,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "2811b1a9e8cc7c68",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "psychotropes-sophrologie-solutions.jpg",
+      "nom": "psychotropes-sophrologie-solutions",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 266582,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 82.5,
+        "h": 100,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        39
+      ],
+      "cadrage_css": "47% 39%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        }
+      ],
+      "qualite": {
+        "nettete": 12.1,
+        "bruit": 0.49,
+        "compression": 1.45,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "470f2b3b9b1e1c4c",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "vaincre-phobie-grace-sophrologie.jpg",
+      "nom": "vaincre-phobie-grace-sophrologie",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 506993,
+      "transparence": false,
+      "sujet": {
+        "x": 8.9,
+        "y": 19.4,
+        "l": 32.4,
+        "h": 43.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        33,
+        44
+      ],
+      "cadrage_css": "33% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 27.1,
+        "bruit": 1.49,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "ed7a3c7c7c644ced",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "sophrologie-alliee-precieuse-ameliorer.jpg",
+      "nom": "sophrologie-alliee-precieuse-ameliorer",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1650,
+      "ratio": "1.21",
+      "ratio_valeur": 1.212,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 374466,
+      "transparence": false,
+      "sujet": {
+        "x": 35.9,
+        "y": 12.9,
+        "l": 46.6,
+        "h": 60.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        59,
+        45
+      ],
+      "cadrage_css": "59% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 15.5,
+        "bruit": 0.63,
+        "compression": 1.37,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8f474b494665664a",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "estime-soi-ingredient-essentiel.jpg",
+      "nom": "estime-soi-ingredient-essentiel",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1418,
+      "ratio": "1.41",
+      "ratio_valeur": 1.41,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 643712,
+      "transparence": false,
+      "sujet": {
+        "x": 40.2,
+        "y": 22.9,
+        "l": 51.3,
+        "h": 77.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        66,
+        64
+      ],
+      "cadrage_css": "66% 64%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 32.6,
+        "bruit": 1.06,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "cedae6cccdcd6872",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "solution-prevenir-soulager-troubles.jpg",
+      "nom": "solution-prevenir-soulager-troubles",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1407,
+      "ratio": "1.42",
+      "ratio_valeur": 1.421,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 367567,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 3.5,
+        "l": 77.9,
+        "h": 96.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        50
+      ],
+      "cadrage_css": "48% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 37.1,
+        "bruit": 0.71,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3038393b63331313",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "sophrologie-outil-complet-gerer.jpg",
+      "nom": "sophrologie-outil-complet-gerer",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1338,
+      "ratio": "3:2",
+      "ratio_valeur": 1.495,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 191263,
+      "transparence": false,
+      "sujet": {
+        "x": 45.8,
+        "y": 18,
+        "l": 26.2,
+        "h": 51.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        59,
+        40
+      ],
+      "cadrage_css": "59% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 9.6,
+        "bruit": 0.36,
+        "compression": 1.48,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c4c6c6cfc38991c3",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "ruminations-apprendre-comprendre-gerer.jpg",
+      "nom": "ruminations-apprendre-comprendre-gerer",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1470,
+      "ratio": "4:3",
+      "ratio_valeur": 1.361,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 426074,
+      "transparence": false,
+      "sujet": {
+        "x": 14.6,
+        "y": 19.3,
+        "l": 77.3,
+        "h": 72.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        49
+      ],
+      "cadrage_css": "52% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "moyen",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        }
+      ],
+      "qualite": {
+        "nettete": 19.1,
+        "bruit": 1.2,
+        "compression": 1.37,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "dbfb7cfcbeccf3f3",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "equilibre-performance-bienfaits.jpg",
+      "nom": "equilibre-performance-bienfaits",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 274694,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 45.3,
+        "l": 90.6,
+        "h": 54.7,
+        "source": "visage"
+      },
+      "visages": 3,
+      "cadrage": [
+        53,
+        71
+      ],
+      "cadrage_css": "53% 71%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 20.7,
+        "bruit": 0.47,
+        "compression": 1.4,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "34d9c3cc6c52b054",
+      "drapeaux": [
+        "autre",
+        "3 visages"
+      ]
+    },
+    {
+      "fichier": "preparation-mentale-allie-indispensable.jpg",
+      "nom": "preparation-mentale-allie-indispensable",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 326965,
+      "transparence": false,
+      "sujet": {
+        "x": 31.3,
+        "y": 0,
+        "l": 38.1,
+        "h": 81.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        43
+      ],
+      "cadrage_css": "51% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 25.3,
+        "bruit": 0.61,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "6524a4c494f28fbc",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "anxiete-consequences-comprendre-gerer.jpg",
+      "nom": "anxiete-consequences-comprendre-gerer",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 179535,
+      "transparence": false,
+      "sujet": {
+        "x": 21.8,
+        "y": 0.7,
+        "l": 62,
+        "h": 99.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        45,
+        38
+      ],
+      "cadrage_css": "45% 38%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 13.9,
+        "bruit": 0.41,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4ccc4c2c25281098",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "crises-angoisse-comprendre-enrayer.jpg",
+      "nom": "crises-angoisse-comprendre-enrayer",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 240942,
+      "transparence": false,
+      "sujet": {
+        "x": 41.6,
+        "y": 10.4,
+        "l": 54.3,
+        "h": 87.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        69,
+        57
+      ],
+      "cadrage_css": "69% 57%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.77,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 11.5,
+        "bruit": 0.53,
+        "compression": 1.48,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c0c2c9c98898c9c0",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "sophrologie-outil-puissant-ameliorer.jpg",
+      "nom": "sophrologie-outil-puissant-ameliorer",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 150749,
+      "transparence": false,
+      "sujet": {
+        "x": 51.3,
+        "y": 0,
+        "l": 34.3,
+        "h": 55,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        69,
+        9
+      ],
+      "cadrage_css": "69% 9%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 5.8,
+        "bruit": 0.24,
+        "compression": 1.55,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "a3a3a5a3a3c28a08",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "floue",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "bienfaits-sophrologie-entreprise.jpg",
+      "nom": "bienfaits-sophrologie-entreprise",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 294804,
+      "transparence": false,
+      "sujet": {
+        "x": 22.5,
+        "y": 7.8,
+        "l": 77.5,
+        "h": 92.2,
+        "source": "corps"
+      },
+      "visages": 4,
+      "cadrage": [
+        45,
+        40
+      ],
+      "cadrage_css": "45% 40%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 30.1,
+        "bruit": 0.46,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "32c2d19387cde3d7",
+      "drapeaux": [
+        "autre",
+        "4 visages"
+      ]
+    },
+    {
+      "fichier": "trouble-anxieux-generalise-tag.jpg",
+      "nom": "trouble-anxieux-generalise-tag",
+      "drapeau": "autre",
+      "largeur": 1986,
+      "hauteur": 1377,
+      "ratio": "1.44",
+      "ratio_valeur": 1.442,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 303260,
+      "transparence": false,
+      "sujet": {
+        "x": 1.5,
+        "y": 1.1,
+        "l": 92.1,
+        "h": 98.9,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        78,
+        33
+      ],
+      "cadrage_css": "78% 33%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        }
+      ],
+      "qualite": {
+        "nettete": 14,
+        "bruit": 0.54,
+        "compression": 0.89,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e1e1c3716161c1e1",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "gerer-poids-grace-sophrologie.jpg",
+      "nom": "gerer-poids-grace-sophrologie",
+      "drapeau": "autre",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 335656,
+      "transparence": false,
+      "sujet": {
+        "x": 0.1,
+        "y": 6.8,
+        "l": 84.2,
+        "h": 93.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        49
+      ],
+      "cadrage_css": "39% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.93
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 20.5,
+        "bruit": 0.66,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c8cbad2c789454de",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "fondements-scientifiques-sophrologie.jpg",
+      "nom": "fondements-scientifiques-sophrologie",
+      "drapeau": "autre",
+      "largeur": 1682,
+      "hauteur": 1174,
+      "ratio": "1.43",
+      "ratio_valeur": 1.433,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 127717,
+      "transparence": false,
+      "sujet": {
+        "x": 5.6,
+        "y": 0.2,
+        "l": 83.8,
+        "h": 99.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        37
+      ],
+      "cadrage_css": "51% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        }
+      ],
+      "qualite": {
+        "nettete": 8.8,
+        "bruit": 0.36,
+        "compression": 0.79,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e0dadacb8b97392b",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "risques-psychosociaux-sophrologie.jpg",
+      "nom": "risques-psychosociaux-sophrologie",
+      "drapeau": "autre",
+      "largeur": 1620,
+      "hauteur": 1080,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 213013,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 0,
+        "l": 99.5,
+        "h": 100,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        45,
+        35
+      ],
+      "cadrage_css": "45% 35%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.99
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.99
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 20.3,
+        "bruit": 0.51,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "726ba2b29c9ccccc",
+      "drapeaux": [
+        "autre",
+        "3 visages"
+      ]
+    },
+    {
+      "fichier": "prestations-tarifs.jpg",
+      "nom": "prestations-tarifs",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 362516,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 33.8,
+        "l": 42.6,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        45
+      ],
+      "cadrage_css": "52% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 39.5,
+        "bruit": 0.62,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "07c1f07370e0c3c3",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "sophrologie-entreprises.jpg",
+      "nom": "sophrologie-entreprises",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 358367,
+      "transparence": false,
+      "sujet": {
+        "x": 18,
+        "y": 1.2,
+        "l": 80.8,
+        "h": 98.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        47
+      ],
+      "cadrage_css": "56% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 24,
+        "bruit": 0.79,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "a565a98928acd252",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "3-accompagner-positif-changement.jpg",
+      "nom": "3-accompagner-positif-changement",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 229422,
+      "transparence": false,
+      "sujet": {
+        "x": 39.7,
+        "y": 30.9,
+        "l": 14.7,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        45
+      ],
+      "cadrage_css": "47% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 30,
+        "bruit": 0.42,
+        "compression": 1.47,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "ffffffcfcbcac46e",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "role-moyens-sophrologie.jpg",
+      "nom": "role-moyens-sophrologie",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1250,
+      "ratio": "16:10",
+      "ratio_valeur": 1.6,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 505759,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 36.8,
+        "l": 44.1,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        51
+      ],
+      "cadrage_css": "57% 51%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 75.4,
+        "bruit": 0.96,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "78fc7c7c7cbcd8d9",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cabinet.jpg",
+      "nom": "cabinet",
+      "drapeau": "lieu",
+      "largeur": 1080,
+      "hauteur": 1080,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 667945,
+      "transparence": false,
+      "sujet": {
+        "x": 64.3,
+        "y": 53.2,
+        "l": 33.9,
+        "h": 35.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        73,
+        62
+      ],
+      "cadrage_css": "73% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.78,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 27.6,
+        "bruit": 0.94,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f078d85858ffb419",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "lieu",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 4.4,
+        "l": 69.1,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "430 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "cabinet-2.webp",
+      "nom": "cabinet-2",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 49486,
+      "transparence": false,
+      "sujet": {
+        "x": 42.7,
+        "y": 31.9,
+        "l": 46.8,
+        "h": 40.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        49
+      ],
+      "cadrage_css": "63% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 72.2,
+        "bruit": 0.95,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue du Terrain · -de-Metz · -Picardie · (site sud) · Rue Colbert · Maison d · -Rue de Rouen · SAINT-HONORÉ · - JEANNE D'ARC",
+        "blocs": 9,
+        "surface": 22.9,
+        "details": [
+          {
+            "texte": "Rue du Terrain",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-de-Metz",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-Picardie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "(site sud)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Colbert",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Maison d",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-Rue de Rouen",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINT-HONORÉ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- JEANNE D'ARC",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c2356cc6ee2ea4c5",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cabinet-3.webp",
+      "nom": "cabinet-3",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 31114,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 15.9,
+        "l": 73.7,
+        "h": 61.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        40
+      ],
+      "cadrage_css": "43% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 45.5,
+        "bruit": 0.62,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "BOUTILLERIE · Cagny · Amiens Padel · A29",
+        "blocs": 4,
+        "surface": 4.2,
+        "details": [
+          {
+            "texte": "BOUTILLERIE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cagny",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Amiens Padel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A29",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2e2445a7ac714530",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "cabinet-4.webp",
+      "nom": "cabinet-4",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15010,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 18.5,
+        "l": 62.9,
+        "h": 42.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        36
+      ],
+      "cadrage_css": "43% 36%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 32.6,
+        "bruit": 0.25,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "A29 · A29 · Saint-Fuscien",
+        "blocs": 3,
+        "surface": 2.3,
+        "details": [
+          {
+            "texte": "A29",
+            "niveau": "marque"
+          },
+          {
+            "texte": "A29",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Saint-Fuscien",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "682e274506c43507",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "filigrane ou marque",
+        "calme gauche/bas/droite/haut"
+      ]
+    },
+    {
+      "fichier": "cabinet-5.webp",
+      "nom": "cabinet-5",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 52780,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 16.2,
+        "l": 39.7,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        32
+      ],
+      "cadrage_css": "52% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 74.4,
+        "bruit": 1.08,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Amiens · Rue · e Jules Verne · Delpech · PLEIN SUD · cathlon Amiens · Rue le verdun · SAINTE-ANNE · - FAUBOURG · NOYON · SAINT-A · Rue de Cagny · SUD EST",
+        "blocs": 13,
+        "surface": 23.6,
+        "details": [
+          {
+            "texte": "Amiens",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "e Jules Verne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Delpech",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PLEIN SUD",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "cathlon Amiens",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue le verdun",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINTE-ANNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- FAUBOURG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "NOYON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINT-A",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Cagny",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "71d9a6657c323370",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cabinet-6.webp",
+      "nom": "cabinet-6",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 32948,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 8.8,
+        "l": 91.2,
+        "h": 67.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        38
+      ],
+      "cadrage_css": "49% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 69,
+        "bruit": 0.57,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "D1029 · aleux/Salouël · - Sortie N°18 · A16 · Saleu: · Rte de Taisnil · D138 · Vers-sur-Selle",
+        "blocs": 8,
+        "surface": 12.6,
+        "details": [
+          {
+            "texte": "D1029",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "aleux/Salouël",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- Sortie N°18",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A16",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Saleu:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rte de Taisnil",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D138",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Vers-sur-Selle",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0f0e648248342342",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cabinet-7.webp",
+      "nom": "cabinet-7",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 35678,
+      "transparence": false,
+      "sujet": {
+        "x": 50.3,
+        "y": 25.9,
+        "l": 28.1,
+        "h": 33.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        39
+      ],
+      "cadrage_css": "63% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        }
+      ],
+      "qualite": {
+        "nettete": 65.9,
+        "bruit": 0.54,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Rte de Cont · A16 · Beauvais · Auchan Hypermarché · AMIENS · D210 · A29 · A29 · Rte d'Amiens · Dury · Rue Grimaux · D1001",
+        "blocs": 12,
+        "surface": 19.5,
+        "details": [
+          {
+            "texte": "Rte de Cont",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A16",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Beauvais",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Auchan Hypermarché",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AMIENS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D210",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A29",
+            "niveau": "marque"
+          },
+          {
+            "texte": "A29",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Rte d'Amiens",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Dury",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Grimaux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D1001",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c187353a43d2d6e7",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "filigrane ou marque",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "cabinet-8.webp",
+      "nom": "cabinet-8",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 20524,
+      "transparence": false,
+      "sujet": {
+        "x": 60.3,
+        "y": 8.8,
+        "l": 35.3,
+        "h": 72.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        79,
+        49
+      ],
+      "cadrage_css": "79% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 40.2,
+        "bruit": 0.37,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "A16 · Pont · CHU Amiens · Sal",
+        "blocs": 4,
+        "surface": 2.7,
+        "details": [
+          {
+            "texte": "A16",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pont",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CHU Amiens",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Sal",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "5233158468999210",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "cabinet-9.webp",
+      "nom": "cabinet-9",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 24780,
+      "transparence": false,
+      "sujet": {
+        "x": 42.6,
+        "y": 13.2,
+        "l": 33.8,
+        "h": 23.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        25
+      ],
+      "cadrage_css": "60% 25%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.43,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Dreuil-lès-Amiens · Saveuse · Paul Cornet",
+        "blocs": 3,
+        "surface": 6.6,
+        "details": [
+          {
+            "texte": "Dreuil-lès-Amiens",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Saveuse",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Paul Cornet",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "120d09140c294d19",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "cabinet-10.webp",
+      "nom": "cabinet-10",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 49404,
+      "transparence": false,
+      "sujet": {
+        "x": 20.5,
+        "y": 42.5,
+        "l": 32.6,
+        "h": 26.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        49
+      ],
+      "cadrage_css": "45% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 70.9,
+        "bruit": 0.95,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Carr · ÉTOUVIE · Rue de Grâce · Rue de Saveuse · Parc Du · Grand Marais · La Somme · Rue de Sully · SAIN · FAUBOURG · DE HEM · RENANCOURT",
+        "blocs": 12,
+        "surface": 23.5,
+        "details": [
+          {
+            "texte": "Carr",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ÉTOUVIE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Grâce",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Saveuse",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Parc Du",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Grand Marais",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Somme",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Sully",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAIN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FAUBOURG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE HEM",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RENANCOURT",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "dccee6a34a71294b",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cabinet-11.webp",
+      "nom": "cabinet-11",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 52994,
+      "transparence": false,
+      "sujet": {
+        "x": 24.2,
+        "y": 23.4,
+        "l": 56.6,
+        "h": 53.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        45
+      ],
+      "cadrage_css": "53% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 66.3,
+        "bruit": 1.02,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "efour Amiens · AMIENS NORD · . Terral · Rue · T-MAURICE · MARIVAU: · McDonald's · Rivery · Les Hortillonnages: · visites guidées en...",
+        "blocs": 10,
+        "surface": 17.8,
+        "details": [
+          {
+            "texte": "efour Amiens",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AMIENS NORD",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": ". Terral",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "T-MAURICE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MARIVAU:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "McDonald's",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rivery",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Les Hortillonnages:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "visites guidées en...",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "da4e4d515b983524",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cabinet-12.webp",
+      "nom": "cabinet-12",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 63802,
+      "transparence": false,
+      "sujet": {
+        "x": 25.4,
+        "y": 33.3,
+        "l": 54.1,
+        "h": 35,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        47
+      ],
+      "cadrage_css": "52% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 59.6,
+        "bruit": 1.35,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "LA HERDE · Camon · CHEUL · Chau. Jules Ferry · AMIENS - · AL-D'AVRE · LE RIDEAU · DES FALISES · ACTION AMIENS · - LONGUEAU · Longueau",
+        "blocs": 11,
+        "surface": 18.1,
+        "details": [
+          {
+            "texte": "LA HERDE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Camon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CHEUL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chau. Jules Ferry",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AMIENS -",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AL-D'AVRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LE RIDEAU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DES FALISES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ACTION AMIENS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- LONGUEAU",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Longueau",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "727336ee162896d0",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "cabinet-13.webp",
+      "nom": "cabinet-13",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 31744,
+      "transparence": false,
+      "sujet": {
+        "x": 49.2,
+        "y": 24.7,
+        "l": 33.5,
+        "h": 36.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        43
+      ],
+      "cadrage_css": "58% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 60.8,
+        "bruit": 0.48,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "E.Leclerc RIVERY · N25 · LE FOND · DE CREUSE · D929 · Rue des Croisettes · Restaurant L · Camon (Ami",
+        "blocs": 8,
+        "surface": 10.2,
+        "details": [
+          {
+            "texte": "E.Leclerc RIVERY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N25",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LE FOND",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE CREUSE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D929",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue des Croisettes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Restaurant L",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Camon (Ami",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e1672c901c636624",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "staticmapservice.png",
+      "nom": "staticmapservice",
+      "drapeau": "lieu",
+      "largeur": 608,
+      "hauteur": 280,
+      "ratio": "2.17",
+      "ratio_valeur": 2.171,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 48907,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 5.9,
+        "l": 77.9,
+        "h": 72.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        41
+      ],
+      "cadrage_css": "44% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 98.5,
+        "bruit": 1.06,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "608 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Rue du Terrain- · Pont-de-Metz · Rue Colbert · Rue de Rouen · Maison de Jules Verne · SAINT-HONORÉ · - JEANNE D'ARC · SAINTE-ANNE · - FAUBOURG · NOYON · PLEIN S",
+        "blocs": 20,
+        "surface": 21.2,
+        "details": [
+          {
+            "texte": "Rue du Terrain-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pont-de-Metz",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Colbert",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Rouen",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Maison de Jules Verne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINT-HONORÉ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- JEANNE D'ARC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINTE-ANNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- FAUBOURG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "NOYON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PLEIN SUD",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINT-AC",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c6ab495d36674e8c",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "approche.jpg",
+      "nom": "approche",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 135176,
+      "transparence": false,
+      "sujet": {
+        "x": 38.4,
+        "y": 42.7,
+        "l": 23.5,
+        "h": 30.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        52
+      ],
+      "cadrage_css": "51% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "haut",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 4.5,
+        "bruit": 0.28,
+        "compression": 1.86,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "3f3f3f6f0b193831",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "compression visible",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "parcours.jpg",
+      "nom": "parcours",
+      "drapeau": "autre",
+      "largeur": 1537,
+      "hauteur": 1901,
+      "ratio": "4:5",
+      "ratio_valeur": 0.809,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 1042165,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        52,
+        51
+      ],
+      "cadrage_css": "52% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 12.4,
+        "bruit": 0.47,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "336153c5c56162e3",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    }
+  ]
+}
