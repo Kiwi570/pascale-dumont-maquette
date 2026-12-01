@@ -1,13 +1,16 @@
 {
- "id": "20261201-171800-standard",
- "date": "2026-12-01T17:35:20.569Z",
+ "id": "20261201-193926-standard-cible-partiel",
+ "date": "2026-12-01T19:39:54.824Z",
  "niveau": "standard",
- "pages": "toutes",
- "etapes": "toutes",
- "version": "1",
+ "pages": "/",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
  "echecs": 0,
- "aRegarder": 34,
- "nonLances": 1,
+ "aRegarder": 5,
+ "nonLances": 0,
  "manquants": 0,
  "statut": "complet"
 }

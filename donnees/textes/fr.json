@@ -23,7 +23,12 @@
     "resalib": "Réserver sur Resalib",
     "itineraire": "Itinéraire",
     "deontologie": "Code de déontologie",
-    "envoiSimule": "Demande simulée : rien n’a été envoyé. Sur le site final, elle arrivera directement chez Pascale."
+    "envoiSimule": "Demande simulée : rien n’a été envoyé. Sur le site final, elle arrivera directement chez Pascale.",
+    "appelOffert": "Appel découverte offert",
+    "appelOffertCourt": "Appel offert",
+    "noteAvis": "5/5 · 47 avis sur Resalib",
+    "noteAvisLabel": "Note de 5 sur 5 sur 47 avis Resalib (nouvel onglet)",
+    "envoye": "Message envoyé (simulation)"
   },
   "pages": {
     "accueil": {
@@ -76,8 +81,10 @@
       "titre2": "se poser,",
       "titre3": "rendre possible.",
       "texte": "J’accompagne adultes, adolescents et enfants dès 6 ans, au cabinet ou à distance, avec trois outils simples : la respiration, le relâchement et la visualisation.",
-      "info": "Appel découverte offert · séance adulte 60 € (1 h)",
-      "alt": "Portrait de Pascale Dumont, sophrologue, souriante"
+      "info": "Séance adulte 60 € (1 h) · au cabinet ou à distance",
+      "alt": "Portrait de Pascale Dumont, sophrologue, souriante",
+      "extrait": "… un lieu chaleureux propice au lâcher prise",
+      "extraitAuteur": "Aline R., avis Google"
     },
     "besoins": {
       "surtitre": "Ce qui peut vous amener",
@@ -104,11 +111,12 @@
       "texte": "Pour ce qui est de l’avenir, il ne s’agit pas de le prévoir mais de le rendre possible.",
       "auteur": "Antoine de Saint-Exupéry",
       "consigne": "Passez la souris sur l’eau",
-      "consigneTactile": "Touchez l’eau"
+      "consigneTactile": "Touchez l’eau",
+      "alt": "Une goutte touche une eau calme et dessine des ondes"
     },
     "principes": {
       "surtitre": "Mon approche",
-      "titre": "Quatre principes, <em>une même onde</em>",
+      "titre": "Quatre principes, une même onde",
       "texte": "Je vous accueille dans la bienveillance, le non-jugement et en toute confidentialité. Ces quatre principes de la sophrologie guident chaque séance.",
       "lien": "Mon approche"
     },
@@ -124,7 +132,7 @@
     },
     "cabinet": {
       "surtitre": "Le cabinet",
-      "titre": "Un cocon à <em>Amiens Sud</em>",
+      "titre": "Un cocon à Amiens Sud",
       "texte": "Un cadre cocooning, aux couleurs chaleureuses, propice au bien-être et à la détente.",
       "note": "Uniquement sur rendez-vous. Pas de salle d’attente ni de secrétariat : merci d’arriver à l’heure.",
       "alt": "Le cabinet de Pascale Dumont : fauteuils, canapé couvert d’un plaid blanc, bibliothèque",
@@ -132,11 +140,17 @@
     },
     "tarifs": {
       "surtitre": "Tarifs",
-      "titre": "Des tarifs <em>clairs</em>",
+      "titre": "Des tarifs clairs",
       "annulation": "Toute séance annulée moins de 48 h avant est due.",
       "paiement": "Chèque, espèces ou virement (avant ou pendant la première séance).",
       "mutuelles": "33 mutuelles prennent en charge la sophrologie, selon Resalib : renseignez-vous auprès de la vôtre.",
-      "lien": "Tarifs et rendez-vous"
+      "lien": "Tarifs et rendez-vous",
+      "commencer": "Pour commencer",
+      "f1t": "Appel découverte offert",
+      "f2t": "Au cabinet, Amiens Sud",
+      "f3t": "À distance, en vidéo",
+      "f4t": "En entreprise",
+      "f4": "Demander un devis"
     },
     "avis": {
       "note": "5/5",
@@ -148,6 +162,29 @@
     "appel": {
       "titre": "Un premier appel, <em>offert</em>",
       "texte": "Pour faire connaissance, poser vos questions et voir ensemble si la sophrologie peut vous aider."
+    },
+    "selecteur": {
+      "surtitre": "Ce qui peut vous amener",
+      "titre": "Qu’est-ce qui vous amène ?",
+      "consigne": "Touchez ce qui vous parle : la réponse s’affiche à côté.",
+      "vide": "Touchez un mot : Pascale vous dit comment elle peut vous accompagner.",
+      "seances": "Au cabinet d’Amiens Sud ou à distance · adulte 60 €, adolescent 55 €, enfant 50 €",
+      "plus": "En savoir plus",
+      "aide": "Choisir un domaine"
+    },
+    "respiration": {
+      "surtitre": "Essayez",
+      "titre": "Une minute avec <em>la goutte</em>",
+      "texte": "Suivez la goutte : elle se remplit, vous inspirez par le nez ; elle se vide, vous soufflez doucement. Cinq respirations, environ une minute.",
+      "commencer": "Commencer",
+      "arreter": "Arrêter",
+      "inspirez": "Inspirez",
+      "soufflez": "Soufflez",
+      "pret": "Prêt·e ?",
+      "compte": "Respiration {n} sur 5",
+      "fin": "Comment vous sentez-vous ? En séance, Pascale vous guide plus loin.",
+      "note": "Un petit exercice de découverte : il ne remplace pas une séance.",
+      "titreLong": "Respirez une minute avec <em>la goutte</em>"
     }
   },
   "qui": {
@@ -161,7 +198,7 @@
     },
     "parcours": {
       "surtitre": "Mon parcours",
-      "titre": "Un chemin vers <em>plus de sens</em>",
+      "titre": "Un chemin vers plus de sens",
       "e1t": "Une vingtaine d’années",
       "e1": "dans la communication, jusqu’à ne plus y trouver de sens.",
       "e2t": "Le développement personnel",
@@ -178,7 +215,9 @@
       "v1": "Bienveillance",
       "v2": "Non-jugement",
       "v3": "Confidentialité",
-      "lien": "Les quatre principes de la sophrologie"
+      "lien": "Les quatre principes de la sophrologie",
+      "citation": "Je vous accueille dans la bienveillance, le non-jugement et en toute confidentialité.",
+      "auteur": "Pascale Dumont"
     },
     "formation": {
       "surtitre": "Ma formation",
@@ -201,6 +240,10 @@
       "surtitre": "Mon cabinet",
       "titre": "Un lieu pour <em>déposer</em> ce qui pèse",
       "texte": "Un cadre cocooning, aux couleurs chaleureuses, propice au bien-être et à la détente. Uniquement sur rendez-vous."
+    },
+    "appel": {
+      "titre": "Faisons <em>connaissance</em>",
+      "texte": "Un premier appel, offert, pour vous présenter et poser toutes vos questions."
     }
   },
   "sophro": {
@@ -219,11 +262,11 @@
     },
     "techniques": {
       "surtitre": "Comment ça marche",
-      "titre": "Trois outils <em>simples</em>"
+      "titre": "Trois outils simples"
     },
     "publics": {
       "surtitre": "Pour qui",
-      "titre": "À chaque âge, <em>sa séance</em>",
+      "titre": "À chaque âge, sa séance",
       "adultes": "Adultes",
       "adultesTexte": "Stress, anxiété, sommeil, confiance, préparation mentale, changements de vie.",
       "ados": "Adolescents",
@@ -240,8 +283,12 @@
     },
     "faq": {
       "surtitre": "Questions",
-      "titre": "Avant de <em>venir</em>",
+      "titre": "Avant de venir",
       "alt": "Une tasse de tisane fumante sur une serviette en lin"
+    },
+    "appel": {
+      "titre": "Essayer une <em>première séance</em>",
+      "texte": "Au cabinet d’Amiens Sud ou à distance, avec un appel découverte offert pour commencer."
     }
   },
   "entreprises": {
@@ -255,7 +302,7 @@
     },
     "enjeux": {
       "surtitre": "Vos enjeux",
-      "titre": "Quatre enjeux, <em>une pratique</em>",
+      "titre": "Quatre enjeux, une pratique",
       "e1": "Réduire le stress",
       "e2": "Prévenir les risques psychosociaux",
       "e3": "Prévenir les troubles musculo-squelettiques",
@@ -268,7 +315,7 @@
     },
     "devis": {
       "surtitre": "Devis",
-      "titre": "Votre demande, <em>en trois étapes</em>",
+      "titre": "Votre demande, en trois étapes",
       "texte": "Un devis personnalisé, sans engagement. Étape 1 : le format ; étape 2 : votre équipe ; étape 3 : vos coordonnées.",
       "etape": "Étape",
       "sur": "sur 3",
@@ -320,7 +367,7 @@
     },
     "grille": {
       "surtitre": "Tous les tarifs",
-      "titre": "Séances et <em>ateliers</em>"
+      "titre": "Séances et ateliers"
     },
     "etapes": {
       "surtitre": "Réserver",
@@ -334,7 +381,7 @@
     },
     "conditions": {
       "surtitre": "Bon à savoir",
-      "titre": "Les <em>conditions</em>",
+      "titre": "Les conditions",
       "c1t": "Annulation",
       "c2t": "Paiement",
       "c3t": "Mutuelles",
@@ -344,7 +391,7 @@
     },
     "contact": {
       "surtitre": "Contact",
-      "titre": "Écrire à <em>Pascale</em>",
+      "titre": "Écrire à Pascale",
       "texte": "Uniquement sur rendez-vous. Pour une question, laissez un message : Pascale vous rappelle.",
       "nom": "Nom",
       "prenom": "Prénom",

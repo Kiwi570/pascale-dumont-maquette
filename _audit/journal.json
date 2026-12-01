@@ -88,6 +88,61 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Images Grok reçues pendant la construction de l'accueil ; visuels provisoires aux noms exacts du plan remplacés à réception."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1.1",
+      "perimetre": [
+        "accueil",
+        "qui-suis-je",
+        "la-sophrologie",
+        "entreprises",
+        "tarifs-rendez-vous",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "v2 : priorités 1 et 2 de l'audit UX et design",
+          "budget": 90,
+          "debut": "2026-12-01T19:40:16+01:00",
+          "fin": "2026-12-01T19:46:00+01:00"
+        },
+        {
+          "etape": "audit standard et corrections",
+          "budget": 25,
+          "debut": "2026-12-01T19:46:00+01:00",
+          "fin": "2026-12-01T20:41:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T20:41:00+01:00",
+          "fin": "2026-12-01T20:45:00+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 1,
+      "modules": [
+        "eau-qui-refracte"
+      ],
+      "audit": {
+        "niveau": "standard",
+        "echecsPremierPassage": 17,
+        "relances": 2,
+        "corrections": [
+          "eau WebGL : démarrage découpé (ImageBitmap) et garde-fou sur 8 images",
+          "liens profonds vers les domaines : cascade en fondu",
+          "photo du cabinet en tirage encadré (source 1080 px)",
+          "premiers écrans 844×390 et 320×568",
+          "légendes d'illustration à 13 px",
+          "médaillon du cabinet assez large pour sa mention"
+        ]
+      },
+      "effetsRetires": [
+        "surface (remplacée par eau-qui-refracte)"
+      ],
+      "grilleDispenses": {},
+      "notes": "v2 demandée après l'audit UX et design (doc Claude)."
     }
   ]
 }

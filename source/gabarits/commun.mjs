@@ -60,7 +60,7 @@ function entete(c) {
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
-      <a class="bouton entete-rdv" href="${c.site.contact.resalib}" target="_blank" rel="noopener" aria-label="${c.s('commun.actionEntete')} ${c.s('commun.nouvelOnglet')}">${c.t('commun.actionEntete')}</a>
+      <a class="bouton entete-rdv lien-resalib" href="${c.site.contact.resalib}" target="_blank" rel="noopener" aria-label="${c.s('commun.actionEntete')} ${c.s('commun.nouvelOnglet')}">${c.t('commun.actionEntete')}</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
     </div>
@@ -122,8 +122,8 @@ function pied(c) {
 
 function barre(c) {
   return html`<div data-barre-fixe>
-  <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')}</a>
-  <a class="bouton" href="${c.site.contact.resalib}" target="_blank" rel="noopener" aria-label="${c.s('commun.actionEntete')} ${c.s('commun.nouvelOnglet')}">${c.t('commun.actionEnteteCourt')}</a>
+  <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appelOffertCourt')}</a>
+  <a class="bouton lien-resalib" href="${c.site.contact.resalib}" target="_blank" rel="noopener" aria-label="${c.s('commun.actionEntete')} ${c.s('commun.nouvelOnglet')}">${c.t('commun.actionEnteteCourt')}</a>
 </div>`;
 }
 

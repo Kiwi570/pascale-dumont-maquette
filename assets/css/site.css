@@ -20,12 +20,12 @@
   --sarcelle-texte: #1D6362;
   --carte: #FBF8F3;
   --accent: var(--magenta);
-  --texte-doux: #5E5750;
+  --texte-doux: #4A443E;
   --ligne: #D9CDBE;
   --rayon: 18px;
   --largeur: 1240px;
 }
-body { font-size: clamp(1rem, .97rem + .2vw, 1.125rem); }
+body { font-size: clamp(1.0625rem, 1rem + .2vw, 1.15rem); }
 h1, h2, h3, h4 { font-weight: 400; letter-spacing: -.005em; }
 h1 em, h2 em, h3 em { color: var(--magenta); font-style: italic; }
 .surtitre { margin: 0 0 1rem; font-size: .84rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--sarcelle-texte); }
@@ -130,19 +130,18 @@ html:not(.js) .hero.ecran { min-height: calc(100svh - 120px); padding-top: 24px;
 @media (max-width: 560px) { .facons-grille { grid-template-columns: minmax(0, 1fr); } }
 
 /* Citation sur l'eau : image plein cadre, surface où tombent des gouttes (canvas). */
-.citation { min-height: min(92svh, 900px); display: grid; align-items: start; background-color: var(--fond); overflow: hidden; }
+.citation { min-height: min(92svh, 900px); display: grid; align-items: start; background-color: var(--fond); overflow: hidden; isolation: isolate; touch-action: pan-y; }
+.citation .eau__fond { position: absolute; inset: 0; z-index: 0; }
 .citation-fond { position: absolute; inset: 0; border-radius: 0; }
-.citation-fond::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(244, 238, 230, .92) 0%, rgba(244, 238, 230, .6) 42%, rgba(244, 238, 230, 0) 70%); pointer-events: none; }
-.citation .mention-ia { z-index: 3; }
-.surface { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; }
-.citation-texte { position: relative; z-index: 2; margin: 0 auto; padding-block: clamp(80px, 12vh, 140px) 40px; text-align: center; pointer-events: none; }
+.eau__canvas { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; pointer-events: none; opacity: 0; transition: opacity .5s; }
+.eau--actif .eau__canvas { opacity: 1; }
+.eau--fige .eau__fond img { filter: url(#eau-figee); transform: scale(1.03); }
+.eau__voile { position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(180deg, rgba(244, 238, 230, .9) 0%, rgba(244, 238, 230, .58) 40%, rgba(244, 238, 230, 0) 66%); }
+.citation .mention-ia { z-index: 4; }
+.citation-texte { position: relative; z-index: 3; margin: 0 auto; padding-block: clamp(80px, 12vh, 140px) 40px; text-align: center; pointer-events: none; }
 .citation-texte blockquote { margin: 0 auto; }
-.citation-texte blockquote p { font-family: var(--police-titres); font-size: clamp(2.1rem, 1.4rem + 3.2vw, 4.6rem); line-height: 1.04; margin: 0 auto .5em; max-width: 17ch; color: var(--taupe); }
+.citation-texte blockquote p { font-family: var(--police-titres); font-size: clamp(2.1rem, 1.4rem + 3.2vw, 4.6rem); line-height: 1.04; margin: 0 auto .5em; max-width: 24ch; color: var(--taupe); }
 .citation-texte figcaption { font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .86rem; color: var(--sarcelle-texte); }
-.surface-consigne { margin-top: 22px; }
-.surface-consigne span { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(251, 248, 243, .9); font-size: .85rem; font-weight: 600; color: var(--taupe); }
-.consigne-tactile { display: none !important; }
-@media (hover: none), (pointer: coarse) { .consigne-souris { display: none !important; } .consigne-tactile { display: inline-block !important; } }
 
 /* Quatre principes : bassin collant (ordinateur), une goutte et son onde par principe. */
 .principes-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
@@ -205,7 +204,7 @@ html:not(.js) .hero.ecran { min-height: calc(100svh - 120px); padding-top: 24px;
 .tarif-prix { font-family: var(--police-titres); font-weight: 400; font-size: clamp(1.7rem, 1.4rem + .8vw, 2.3rem); white-space: nowrap; text-align: right; min-width: 3.4em; }
 .conditions-courtes { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 8px; font-size: .95rem; color: var(--texte-doux); }
 .conditions-courtes li { padding-left: 20px; position: relative; }
-.conditions-courtes li::before { content: ''; position: absolute; left: 0; top: .55em; width: 8px; height: 8px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--sarcelle); }
+.conditions-courtes li::before { content: ''; position: absolute; left: 0; top: .75em; width: 10px; height: 2px; background: var(--sarcelle); }
 .avis { position: sticky; top: calc(var(--entete-h) + 32px); padding: clamp(26px, 3vw, 44px); border-radius: 24px; background: var(--sable); }
 .avis-note { display: flex; align-items: center; gap: 16px; }
 .avis-gouttes { display: flex; gap: 6px; align-items: flex-end; }
@@ -245,7 +244,7 @@ html:not(.js) .hero.ecran { min-height: calc(100svh - 120px); padding-top: 24px;
 
 /* ——— Pages intérieures : composants communs ——— */
 .info-cle { display: flex; align-items: center; gap: .6em; margin: 0; font-weight: 600; font-size: .98rem; }
-.info-cle .goutte { width: .7em; height: 1.07em; }
+.info-cle::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--sarcelle); }
 .ouv-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
 .petit { font-size: .92rem; color: var(--texte-doux); }
 .titre-geant { font-size: clamp(3.2rem, min(9vw, 15vh), 9.6rem); line-height: .92; margin: 0; }
@@ -436,7 +435,7 @@ html:not(.js) .hero.ecran { min-height: calc(100svh - 120px); padding-top: 24px;
 .prix-geant { position: relative; display: inline-grid; justify-items: center; margin: 14px 0 0; }
 .prix-geant strong { position: relative; z-index: 1; font-family: var(--police-titres); font-weight: 400; font-size: clamp(6rem, min(17vw, 27vh), 15rem); line-height: 1.28; letter-spacing: -.02em; }
 .prix-goutte { position: absolute; z-index: 2; top: -4%; right: 4%; width: clamp(22px, 2.4vw, 34px); height: auto; aspect-ratio: 140 / 214; }
-.prix-onde { position: absolute; left: 50%; bottom: 4%; width: 120%; max-width: calc(100vw - 2 * var(--gouttiere)); transform: translateX(-50%); overflow: visible; }
+.prix-onde { position: absolute; left: 0; bottom: 4%; width: 100%; overflow: visible; }
 .prix-onde ellipse { fill: none; stroke: var(--sarcelle); stroke-width: 1.4; transform-box: fill-box; transform-origin: center; }
 .prix-texte { font-size: 1.1rem; color: var(--texte-doux); max-width: 26em; }
 .ouv-rdv-media { aspect-ratio: 4 / 5; max-height: 74svh; }
@@ -496,3 +495,150 @@ html.js:not(.secours):not([data-arrivee="retour"]) .principe:not(.vu) .principe-
 .principe .principe-goutte .goutte { transition: transform .7s cubic-bezier(.5, 0, .75, 0) .1s, opacity .3s linear .1s; }
 @media (max-height: 620px) and (min-width: 761px) { .ouv-rdv .surtitre, .prix-texte { display: none; } .prix-geant strong { font-size: clamp(3.6rem, 17vh, 6rem); } .ouv-rdv h1 { font-size: clamp(2rem, 7vh, 3rem); } }
 html:not(.js) .ouv-rdv { padding-top: 24px; min-height: 0; }
+
+/* ——— v2 ——— */
+/* Liens vers Resalib : on quitte le site, la flèche le dit. */
+.bouton.lien-resalib::after, .entete-rdv::after, [data-barre-fixe] .lien-resalib::after { content: '↗'; font-weight: 500; }
+.lien-fleche.lien-resalib::after { content: '↗'; }
+/* Retour au survol : une onde part du bouton. */
+@keyframes onde-bouton { from { box-shadow: 0 0 0 0 rgba(198, 28, 99, .38); } to { box-shadow: 0 0 0 16px rgba(198, 28, 99, 0); } }
+@media (hover: hover) { .bouton:not(.bouton--contour):not(.bouton--clair):hover { animation: onde-bouton .9s var(--courbe); } }
+.bouton:not(.bouton--contour):not(.bouton--clair):active { animation: onde-bouton .7s var(--courbe); }
+
+/* Ouverture : preuve sous les boutons. */
+.hero-preuve { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 0 0 10px; }
+.hero-note { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 600; text-decoration: none; }
+.hero-note:hover span:last-child { text-decoration: underline; text-underline-offset: .25em; }
+.hero-note .avis-gouttes .goutte { width: 12px; height: 18px; }
+.hero-extrait { font-family: var(--police-titres); font-style: italic; font-size: 1.15rem; color: var(--texte-doux); }
+.hero-extrait small { font-family: var(--police-texte); font-style: normal; font-size: .85rem; margin-left: 4px; }
+.hero-info { font-weight: 500; color: var(--texte-doux); }
+.ondes--hero ellipse { stroke-width: 2.4; }
+@media (max-width: 760px) { .hero-appel, .hero-extrait { display: none; } }
+
+/* Sélecteur « Qu'est-ce qui vous amène ? » */
+.selecteur { padding-block: clamp(72px, 9vw, 128px); background: var(--sable); }
+.selecteur-grille { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.selecteur-consigne { color: var(--texte-doux); }
+.puces { list-style: none; margin: 22px 0 26px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.puce { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 22px; border: 1.5px solid rgba(59, 54, 49, .22); border-radius: 999px; background: var(--carte); color: var(--texte); font-family: var(--police-titres); font-size: clamp(1.35rem, 1.1rem + .7vw, 1.75rem); line-height: 1.1; transition: border-color .25s, background-color .25s, transform .25s var(--courbe); }
+.puce::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: var(--sable-fonce); transition: background-color .25s, transform .25s; }
+.puce:hover { border-color: var(--magenta); }
+.puce[aria-pressed="true"] { border-color: var(--magenta); background: #fff; }
+.puce[aria-pressed="true"]::before { background: var(--magenta); transform: scale(1.3); }
+.reponses { position: relative; min-height: 320px; padding: clamp(28px, 3vw, 48px); padding-top: 150px; border-radius: 28px; background: var(--fond); box-shadow: 0 24px 60px -40px rgba(59, 54, 49, .45); }
+.reponse-goutte { position: absolute; left: 50%; top: 14px; width: 120px; height: 150px; transform: translateX(-50%); overflow: visible; }
+.reponse-ondes ellipse { opacity: 0; transform-box: fill-box; transform-origin: center; }
+.reponse h3 { font-size: clamp(2.2rem, 1.6rem + 1.8vw, 3.4rem); margin: 0 0 .3em; color: var(--magenta); }
+.reponse p { margin: 0 0 14px; }
+.reponse--vide p { font-family: var(--police-titres); font-size: clamp(1.5rem, 1.2rem + .8vw, 2rem); line-height: 1.2; color: var(--texte-doux); text-align: center; }
+.reponse-seances { font-size: .97rem; color: var(--texte-doux); padding-top: 12px; border-top: 1px solid var(--ligne); }
+.reponse-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; margin-top: 18px !important; }
+html.js .reponses .reponse { display: none; }
+html.js .reponses .reponse.actif { display: block; }
+html:not(.js) .reponse--vide, html:not(.js) .reponse-goutte { display: none; }
+html:not(.js) .reponses { padding-top: clamp(28px, 3vw, 48px); }
+html:not(.js) .reponse + .reponse { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--ligne); }
+@media (max-width: 900px) { .selecteur-grille { grid-template-columns: minmax(0, 1fr); } .puce { min-height: 46px; padding: 6px 16px; } .reponses { min-height: 0; } }
+
+/* Quatre principes en scène, sur fond taupe. */
+.principes { background: var(--taupe); color: var(--fond); }
+.principes .surtitre { color: #8FD3D2; }
+.principes h2, .principes h3 { color: var(--fond); }
+.principes p { color: #D8CEC3; }
+.principe-n { color: #8FD3D2; }
+.bassin { margin-top: 26px; }
+.bassin-eau { fill: url(#bassin-degrade); stroke: rgba(234, 220, 206, .22); stroke-width: 1.5; }
+.bassin-point[data-i="0"] { color: #D2BEA5; } .bassin-point[data-i="1"] { color: #5DBDBD; } .bassin-point[data-i="2"] { color: #EADCCE; } .bassin-point[data-i="3"] { color: #F08BB2; }
+.principes .g-sable { fill: #D2BEA5; } .principes .g-sarcelle { fill: #5DBDBD; } .principes .g-taupe { fill: #EADCCE; } .principes .g-magenta { fill: #F08BB2; }
+.bassin-nom { font: 400 15px var(--police-titres); fill: var(--fond); opacity: 0; }
+html:not(.js) .bassin-nom, html.secours .bassin-nom { opacity: 1; }
+.principes-liste { gap: clamp(36px, 9vh, 110px); }
+@media (max-width: 900px) {
+  .bassin { display: block; max-width: 520px; }
+  .principes-liste { margin-top: 12px; }
+}
+
+/* « Une minute avec la goutte » */
+.respiration { padding-block: clamp(72px, 9vw, 128px); background: var(--fond); }
+.respiration-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.respiration-texte > p:not(.surtitre) { max-width: 34em; }
+.respiration-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 22px 0 14px; }
+.respiration-compte { font-weight: 600; color: var(--sarcelle-texte); min-width: 12ch; font-variant-numeric: tabular-nums; }
+.respiration-fin { font-family: var(--police-titres); font-size: 1.4rem; line-height: 1.25; }
+.respiration-goutte { position: relative; margin: 0; display: grid; justify-items: center; }
+.respiration-svg { width: min(100%, 300px, calc(52svh * .68)); height: auto; overflow: visible; position: relative; z-index: 1; }
+.respiration-fond { fill: #FBF8F3; }
+.respiration-vague { fill: var(--sarcelle); }
+.respiration-vague--2 { fill: #7CC2C1; opacity: .55; }
+.respiration-trait { fill: none; stroke: var(--taupe); stroke-width: 2.5; }
+.ondes--respiration { left: 50%; bottom: 40px; width: 130%; transform: translateX(-50%); }
+.respiration-consigne { margin-top: 18px; font-family: var(--police-titres); font-style: italic; font-size: clamp(1.8rem, 1.4rem + 1.2vw, 2.6rem); line-height: 1.1; color: var(--taupe); min-height: 1.2em; text-align: center; }
+.respiration--longue { background: var(--sable); }
+.respiration--longue .respiration-svg { width: min(100%, 360px, calc(60svh * .68)); }
+@media (max-width: 760px) { .respiration-grille { grid-template-columns: minmax(0, 1fr); } .respiration-svg { width: min(56vw, 230px); } }
+
+/* Cabinet : la vraie photo en tirage encadré, à la taille que permet sa définition (1080 px à la source),
+   l'illustration en médaillon. Une photo plus fine pourra passer en grand. */
+.cabinet-scene { justify-self: center; width: min(100%, 31vw, 52svh); padding-bottom: 0; margin-bottom: 10%; }
+.cabinet-fond { aspect-ratio: 4 / 5; border: 10px solid #fff; border-radius: 6px; box-shadow: 0 24px 48px -26px rgba(59, 54, 49, .45); }
+.cabinet-photo { right: -30%; bottom: -10%; width: max(50%, 164px); aspect-ratio: 4 / 5; } /* 164 px : la mention tient sur une ligne, cadre compris */
+@media (max-width: 900px) {
+  .cabinet-scene { width: min(100%, 72vw, 36svh); margin: 0 auto 12%; transform: translateX(-8%); }
+  .cabinet-photo { right: -22%; width: max(48%, 164px); }
+}
+@media (max-width: 900px) and (max-height: 500px) { .cabinet-scene { width: min(100%, 28vw); } }
+
+/* Pour commencer (sous les tarifs). */
+.commencer { margin-top: clamp(40px, 6vw, 72px); padding-top: 28px; border-top: 1px solid var(--ligne); }
+.commencer-titre { font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .84rem; color: var(--sarcelle-texte); }
+.commencer-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px clamp(16px, 2.4vw, 36px); }
+.commencer-liste li { display: grid; align-content: start; gap: 4px; }
+.commencer-n { font-family: var(--police-titres); font-style: italic; font-size: 1.6rem; line-height: 1; color: var(--sarcelle-texte); }
+.commencer-liste strong { font-weight: 600; }
+@media (max-width: 900px) { .commencer-liste { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .commencer-liste { grid-template-columns: minmax(0, 1fr); } }
+
+/* Qui suis-je : la phrase de Pascale en très grand. */
+.grande-citation { margin: 0 0 clamp(32px, 5vw, 56px); }
+.grande-citation blockquote { margin: 0; }
+.grande-citation p { font-family: var(--police-titres); font-size: clamp(2.4rem, 1.4rem + 4vw, 5.4rem); line-height: 1.06; max-width: 20ch; margin: 0 0 .3em; }
+.grande-citation figcaption { font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .86rem; color: var(--sarcelle-texte); }
+.approche-suite { max-width: 46rem; }
+.approche-suite h2 { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.8rem); }
+.valeurs li { gap: 0; }
+.valeurs { gap: 14px 56px; }
+.frise-point { position: absolute; left: -40px; top: .55em; width: 14px; height: 14px; border-radius: 50%; background: var(--fond); border: 3px solid var(--sarcelle); }
+.specialisations li { grid-template-columns: minmax(0, 1fr); padding-left: 20px; position: relative; }
+.specialisations li::before { content: ''; position: absolute; left: 0; top: .8em; width: 10px; height: 2px; background: var(--magenta); }
+
+/* La sophrologie : domaines sans goutte. */
+.domaines-liste li { grid-template-columns: minmax(0, 1fr); }
+
+/* Entreprises : enjeux et formats numérotés. */
+.format-n { font-family: var(--police-titres); font-style: italic; font-size: 2.2rem; line-height: 1; color: var(--sarcelle-texte); }
+.enjeux-liste li { padding-top: 22px; }
+
+/* Tarifs : trois temps numérotés. */
+.etape-n { font-family: var(--police-titres); font-style: italic; font-size: clamp(3rem, 2rem + 2.6vw, 4.6rem); line-height: 1; color: var(--sarcelle-texte); }
+
+/* Retour physique à l'envoi d'un formulaire : une goutte tombe dans le bouton, son onde confirme. */
+.envoi-goutte { position: absolute; left: 50%; top: -46px; width: 18px; height: 28px; margin-left: -9px; pointer-events: none; }
+.formulaire [type="submit"] { position: relative; overflow: visible; }
+.formulaire [type="submit"].envoi-ok { animation: onde-bouton 1s var(--courbe) 2; }
+.eau__indice { margin-top: 18px; }
+.eau__indice span { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(251, 248, 243, .92); font-size: max(13px, .85rem); font-weight: 600; color: var(--taupe); }
+.eau__indice .eau__indice-doigt { display: none; }
+@media (hover: none), (pointer: coarse) { .eau__indice .eau__indice-souris { display: none; } .eau__indice .eau__indice-doigt { display: inline-block; } }
+.citation:not(.eau--actif) .eau__indice { visibility: hidden; }
+
+/* v2, après audit : liens profonds vers un domaine (la liste entre en cascade), légendes d'illustration à 13 px,
+   premiers écrans très bas (téléphone à l'horizontale, 320×568). */
+/* Les domaines sont visés par des liens profonds (sélecteur de l'accueil) : ils arrivent en fondu, sans glisser,
+   pour que le saut vers l'un d'eux tombe juste sous l'en-tête. */
+html.js:not(.secours):not([data-arrivee="retour"]) .domaines-liste[data-anime="cascade"] > * { transform: none; }
+.mention-ia { font-size: 13px; }
+@media (max-height: 500px) and (min-width: 761px) { .hero .hero-titre { font-size: clamp(2rem, 9vh, 3rem); } .hero-actions { gap: 8px; } .hero-preuve { margin-bottom: 0; } }
+@media (max-width: 760px) and (max-height: 600px) {
+  .ouv-entreprise-carte > p:not(.surtitre):not(.ouv-actions):not(.info-cle), .ouv-qui-texte { display: none; }
+}

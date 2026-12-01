@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+import { demarrerServeur } from '/home/claude/pascale-dumont-maquette/_audit/serveur.mjs';
+const srv = await demarrerServeur('/home/claude/pascale-dumont-maquette');
+const b = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader'] });
+const p = await b.newPage({ viewport: { width: 1366, height: 768 } }); await p.goto(srv.adresse + '/'); await p.waitForTimeout(3500);
+await p.evaluate(() => document.querySelector('#citation').scrollIntoView()); await p.waitForTimeout(6000);
+console.log(await p.evaluate(() => document.querySelector('#citation').className));
+await p.goto(srv.adresse + '/la-sophrologie#domaine-sommeil'); await p.waitForTimeout(3500);
+console.log(await p.evaluate(() => { const e = document.querySelector('#domaine-sommeil'); const h = document.querySelector('header, .entete'); return [Math.round(e.getBoundingClientRect().top), Math.round(h.getBoundingClientRect().bottom)]; }));
+await b.close(); await srv.fermer();

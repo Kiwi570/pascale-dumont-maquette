@@ -19,7 +19,7 @@ export default (c) => html`
       </div>
       <p class="prix-texte ouv" data-anime="gsap">${c.t('rdv.ouverture.prixTexte')}</p>
       <p class="ouv-actions ouv" data-anime="gsap">${rdv(c, { texte: c.s('commun.resalib'), attrs: 'data-action-principale data-survol="magnetique"' })} <a class="bouton bouton--contour" href="#contact" data-sans-transition>${c.t('rdv.contact.titreCourt')}</a></p>
-      <p class="info-cle ouv" data-info-cle data-anime="gsap">${goutte('sarcelle')}<span>${c.t('rdv.ouverture.info')}</span></p>
+      <p class="info-cle ouv" data-info-cle data-anime="gsap"><span>${c.t('rdv.ouverture.info')}</span></p>
     </div>
     ${c.media({ nom: 'grok/tisane', alt: c.s('rdv.ouverture.alt'), priorite: true, classe: 'ouv-rdv-media', cadrage: '45% 55%', sizes: '(max-width: 760px) 100vw, 38vw', attrs: 'data-iris-centre data-fx="parallaxe" data-fx-force="6"' })}
   </div>
@@ -36,10 +36,10 @@ export default (c) => html`
       <p class="surtitre">${c.t('rdv.conditions.surtitre')}</p>
       <h2 data-anime="lignes">${c.tb('rdv.conditions.titre')}</h2>
       <dl data-anime="cascade">
-        <div><dt>${goutte('magenta')}${c.t('rdv.conditions.c1t')}</dt><dd>${c.t('accueil.tarifs.annulation')}</dd></div>
-        <div><dt>${goutte('sarcelle')}${c.t('rdv.conditions.c2t')}</dt><dd>${c.t('accueil.tarifs.paiement')}</dd></div>
-        <div><dt>${goutte('sable')}${c.t('rdv.conditions.c3t')}</dt><dd>${c.t('rdv.conditions.c3')}</dd></div>
-        <div><dt>${goutte('taupe')}${c.t('rdv.conditions.c4t')}</dt><dd>${c.t('rdv.conditions.c4')}</dd></div>
+        <div><dt>${c.t('rdv.conditions.c1t')}</dt><dd>${c.t('accueil.tarifs.annulation')}</dd></div>
+        <div><dt>${c.t('rdv.conditions.c2t')}</dt><dd>${c.t('accueil.tarifs.paiement')}</dd></div>
+        <div><dt>${c.t('rdv.conditions.c3t')}</dt><dd>${c.t('rdv.conditions.c3')}</dd></div>
+        <div><dt>${c.t('rdv.conditions.c4t')}</dt><dd>${c.t('rdv.conditions.c4')}</dd></div>
       </dl>
     </div>
   </div>
@@ -52,11 +52,10 @@ export default (c) => html`
       <h2 data-anime="lignes">${c.tb('rdv.etapes.titre')}</h2>
     </div>
     <div class="etapes-scene">
-      <svg class="etapes-trait" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M20 20 C 260 -6, 420 46, 500 20 S 780 -6, 980 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
       <ol class="etapes-liste" data-anime="cascade">
-        <li>${goutte('magenta')}<h3>${c.t('rdv.etapes.e1t')}</h3><p>${c.t('rdv.etapes.e1')}</p><a class="lien-fleche" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></li>
-        <li>${goutte('sarcelle')}<h3>${c.t('rdv.etapes.e2t')}</h3><p>${c.t('rdv.etapes.e2')}</p>${rdv(c, { classe: 'lien-fleche', texte: c.s('commun.resalib') })}</li>
-        <li>${goutte('sable')}<h3>${c.t('rdv.etapes.e3t')}</h3><p>${c.t('rdv.etapes.e3')}</p><a class="lien-fleche" href="${c.site.contact.itineraire}" target="_blank" rel="noopener" aria-label="${c.s('commun.itineraire')} ${c.s('commun.nouvelOnglet')}">${c.t('commun.itineraire')}</a></li>
+        <li><span class="etape-n">1</span><h3>${c.t('rdv.etapes.e1t')}</h3><p>${c.t('rdv.etapes.e1')}</p><a class="lien-fleche" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></li>
+        <li><span class="etape-n">2</span><h3>${c.t('rdv.etapes.e2t')}</h3><p>${c.t('rdv.etapes.e2')}</p>${rdv(c, { classe: 'lien-fleche', texte: c.s('commun.resalib') })}</li>
+        <li><span class="etape-n">3</span><h3>${c.t('rdv.etapes.e3t')}</h3><p>${c.t('rdv.etapes.e3')}</p><a class="lien-fleche" href="${c.site.contact.itineraire}" target="_blank" rel="noopener" aria-label="${c.s('commun.itineraire')} ${c.s('commun.nouvelOnglet')}">${c.t('commun.itineraire')}</a></li>
       </ol>
     </div>
   </div>
@@ -88,7 +87,7 @@ export default (c) => html`
         <figcaption>${c.t('rdv.contact.carte')} · <a class="lien-fleche" href="${c.site.contact.itineraire}" target="_blank" rel="noopener" aria-label="${c.s('commun.itineraire')} ${c.s('commun.nouvelOnglet')}">${c.t('commun.itineraire')}</a></figcaption>
       </figure>
     </div>
-    <form class="formulaire contact-form" data-formulaire action="#" novalidate>
+    <form class="formulaire contact-form" data-formulaire data-grille="retour" action="#" novalidate>
       <div class="champs-2">
         <div class="champ"><label for="c-nom">${c.t('rdv.contact.nom')}</label><input id="c-nom" name="nom" autocomplete="family-name" required></div>
         <div class="champ"><label for="c-prenom">${c.t('rdv.contact.prenom')}</label><input id="c-prenom" name="prenom" autocomplete="given-name" required></div>

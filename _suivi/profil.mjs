@@ -1,0 +1,16 @@
+import { chromium } from 'playwright';
+import { demarrerServeur } from '../_audit/serveur.mjs';
+const srv = await demarrerServeur(process.cwd());
+const b = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader'] });
+const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
+const p = await ctx.newPage();
+const cdp = await ctx.newCDPSession(p); await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+await p.goto(srv.adresse + '/'); await p.waitForTimeout(6000);
+await p.evaluate(() => window.scrollTo(0, 3000)); await p.waitForTimeout(800);
+await cdp.send('Profiler.enable'); await cdp.send('Profiler.setSamplingInterval', { interval: 200 }); await cdp.send('Profiler.start');
+await p.evaluate(() => window.scrollTo(0, 3900)); await p.waitForTimeout(2500);
+const { profile } = await cdp.send('Profiler.stop');
+const dt = {}; const byId = new Map(profile.nodes.map((n) => [n.id, n]));
+const tot = {}; profile.samples.forEach((id, i) => { const n = byId.get(id); const k = n.callFrame.functionName + ' ' + n.callFrame.url.split('/').pop() + ':' + n.callFrame.lineNumber; tot[k] = (tot[k] || 0) + (profile.timeDeltas[i] || 0) / 1000; });
+console.log(Object.entries(tot).sort((a, b) => b[1] - a[1]).slice(0, 15).map(([k, v]) => Math.round(v) + 'ms ' + k).join('\n'));
+await b.close(); await srv.fermer();

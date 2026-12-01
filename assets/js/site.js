@@ -1,8 +1,8 @@
 /* Effets propres à Pascale Dumont (direction « Les gouttes »). Le socle gère ouverture, voile, en-tête, menu,
    défilement, boucles et bibliothèque d'effets ; ici seulement ce qui vient de son métier et de son logo.
-   Effets du plan (data-effet) : ondes, surface, quatre-principes, etymologie, plus les mouvements d'ouverture
+   Effets du plan (data-effet) : ondes, eau-refraction (module), quatre-principes, respiration-goutte, selecteur-besoins, etymologie, plus les mouvements d’ouverture
    des pages intérieures (bandeau-qui, ouverture-entreprise, goutte-prix). */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -37,69 +37,17 @@ function ondes() {
   }
 }
 
-/* Surface : des gouttes tombent sur l'eau de la citation ; la souris (ou le doigt) en fait tomber d'autres. */
-function surface() {
-  const canvas = $('canvas.surface');
-  if (!canvas) return;
-  const ctx = canvas.getContext('2d');
-  const section = canvas.parentElement;
-  let w = 0, h = 0, dpr = 1;
-  const taille = () => {
-    dpr = Math.min(window.devicePixelRatio || 1, ordinateur() ? 1.25 : 1);
-    w = section.clientWidth; h = section.clientHeight;
-    canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
-  };
-  taille();
-  new ResizeObserver(taille).observe(section);
-  const COUL = ['255,255,255', '255,255,255', '62,157,157', '198,28,99'];
-  /* Gouttes automatiques : suite fixe (identique avec ou sans souris), une toutes les 1,4 s. */
-  const auto = (k) => {
-    const r = (s) => { const x = Math.sin(k * 127.1 + s * 311.7) * 43758.5453; return x - Math.floor(x); };
-    return { x: 0.12 + r(1) * 0.76, y: 0.62 + r(2) * 0.3, c: COUL[Math.floor(r(3) * 4)], vie: 3.2 };
-  };
-  const main = [];
-  let derniere = 0;
-  const ajouter = (e) => {
-    const now = performance.now() / 1000;
-    if (now - derniere < 0.12) return;
-    derniere = now;
-    const b = canvas.getBoundingClientRect();
-    const x = (e.clientX - b.left) / b.width, y = (e.clientY - b.top) / b.height;
-    if (x < 0 || x > 1 || y < 0 || y > 1) return;
-    main.push({ x, y, c: '255,255,255', vie: 1.25, t0: now });
-    if (main.length > 24) main.shift();
-  };
-  section.addEventListener('pointermove', ajouter, { passive: true });
-  section.addEventListener('pointerdown', ajouter, { passive: true });
-  const anneau = (x, y, age, vie, c, force) => {
-    const p = age / vie;
-    if (p < 0 || p > 1) return;
-    for (let j = 0; j < 3; j++) {
-      const q = p - j * 0.12;
-      if (q <= 0) continue;
-      const rx = q * Math.min(w, 900) * 0.22 * force;
-      ctx.strokeStyle = `rgba(${c},${((1 - p) * (0.8 - j * 0.2)).toFixed(3)})`;
-      ctx.lineWidth = 1.6 * dpr;
-      ctx.beginPath();
-      ctx.ellipse(x * w * dpr, y * h * dpr, rx * dpr, rx * 0.26 * dpr, 0, 0, Math.PI * 2);
-      ctx.stroke();
-    }
-  };
-  boucle(canvas, (dt, t) => {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    const pas = 1.4, k0 = Math.floor(t / pas);
-    for (let k = k0 - 3; k <= k0; k++) {
-      if (k < 0) continue;
-      const g = auto(k);
-      anneau(g.x, g.y, t - k * pas, g.vie, g.c, 1);
-    }
-    const now = performance.now() / 1000;
-    for (let i = main.length - 1; i >= 0; i--) {
-      const g = main[i];
-      if (now - g.t0 > g.vie) { main.splice(i, 1); continue; }
-      anneau(g.x, g.y, now - g.t0, g.vie, g.c, 0.55);
-    }
-  });
+/* Eau de la citation : module « eau-qui-refracte » de la bibliothèque (réfraction WebGL, ronds au pointeur, gouttes
+   spontanées), chargé seulement quand la section approche. Sans WebGL : distorsion figée ; sans JavaScript : image nette. */
+function eau() {
+  const section = $('.citation.eau');
+  if (!section) return;
+  const io = new IntersectionObserver(([e]) => {
+    if (!e.isIntersecting) return;
+    io.disconnect();
+    import("./modules/eau-qui-refracte.js?v=2").then((m) => m.init(section, { focus: [0.5, 0.62], ouverture: false, clarifie: false, gouttes: true, force: 1.15, reflet: '#ffffff', teinte: '#3E9D9D', teinteForce: 0.06 })).catch((err) => console.warn('[eau]', err));
+  }, { rootMargin: '400px 0px' });
+  io.observe(section);
 }
 
 /* Quatre principes : une goutte tombe dans le bassin quand son principe arrive, son onde reste et rejoint les autres. */
@@ -118,10 +66,16 @@ function quatrePrincipes() {
   boucle(bassin, (dt, t) => {
     points.forEach((p, i) => { if (tls[i].progress() === 1) p.style.opacity = (0.8 + 0.2 * Math.sin(t * 1.3 + i)).toFixed(3); });
   });
-  $$('.principe').forEach((li) => {
-    const i = +li.dataset.i;
-    ST().create({ trigger: li, start: 'top 62%', onEnter: () => tls[i] && tls[i].play(), onLeaveBack: () => tls[i] && tls[i].reverse() });
-  });
+  const noms = $$('.bassin-nom', bassin);
+  tls.forEach((tl, i) => { if (noms[i]) tl.fromTo(noms[i], { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out' }, 0.75); });
+  if (ordinateur()) {
+    $$('.principe').forEach((li) => {
+      const i = +li.dataset.i;
+      ST().create({ trigger: li, start: 'top 62%', onEnter: () => tls[i] && tls[i].play(), onLeaveBack: () => tls[i] && tls[i].reverse() });
+    });
+  } else {
+    ST().create({ trigger: bassin, start: 'top 78%', once: true, onEnter: () => tls.forEach((tl, i) => gsap.delayedCall(i * 0.7, () => tl.play())) });
+  }
 }
 
 /* Note en gouttes : les cinq gouttes tombent l'une après l'autre quand l'avis arrive. */
@@ -218,7 +172,7 @@ function devis() {
   if (!f) return;
   const etapes = $$('.etape', f), pastilles = $$('.devis-etapes li', f);
   const recap = { format: $('[data-recap-format]'), effectif: $('[data-recap-effectif]'), theme: $('[data-recap-theme]'), groupe: $('[data-recap-groupe]') };
-  const unite = recap.effectif ? recap.effectif.textContent.replace(/^[\d\s]+/, '') : '';
+  const unite = recap.effectif ? '\u00a0' + (recap.effectif.dataset.unite || '') : '';
   let i = 0;
   const montrer = (n, focus = true) => {
     const avant = f.offsetHeight;
@@ -273,6 +227,85 @@ function planOndes() {
   });
 }
 
+/* Sélecteur « Qu'est-ce qui vous amène ? » : un mot touché, une goutte tombe sur la réponse, son onde s'ouvre. */
+function selecteur() {
+  const zone = $('#reponses');
+  if (!zone || !gsap) return;
+  const puces = $$('.puce'), reponses = $$('.reponse', zone);
+  const forme = $('.reponse-goutte-forme', zone), ondes = $$('.reponse-ondes ellipse', zone);
+  let chute = null;
+  const tomber = () => {
+    if (chute) chute.kill();
+    chute = gsap.timeline()
+      .fromTo(forme, { y: -60, opacity: 0, scaleY: 1.15 }, { y: 0, opacity: 1, scaleY: 1, duration: 0.45, ease: 'power2.in', transformOrigin: '50% 100%' })
+      .fromTo(ondes, { scale: 0.2, opacity: 0.9 }, { scale: (i) => 1.6 + i * 0.7, opacity: 0, duration: 1.1, ease: 'power2.out', stagger: 0.12 }, 0.4);
+  };
+  puces.forEach((b) => b.addEventListener('click', () => {
+    const id = b.dataset.domaine;
+    puces.forEach((p) => p.setAttribute('aria-pressed', String(p === b)));
+    reponses.forEach((r) => r.classList.toggle('actif', r.dataset.reponse === id));
+    const r = reponses.find((x) => x.dataset.reponse === id);
+    if (r) gsap.fromTo(r, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: 'power2.out', delay: 0.25 });
+    tomber();
+  }));
+  /* Au repos, la goutte flotte au-dessus de la réponse : on voit qu'il se passe quelque chose ici. */
+  boucle(zone, (dt, t) => { if (!chute || !chute.isActive()) forme.style.transform = `translateY(${(Math.sin(t * 1.4) * 4).toFixed(2)}px)`; });
+}
+
+/* « Une minute avec la goutte » : 5 respirations (inspirer 4 s, souffler 6 s) ; au repos, l'eau ondule doucement. */
+function respirer() {
+  $$('.respiration').forEach((sec) => {
+    const bouton = $('[data-respirer]', sec), liquide = $('.respiration-liquide', sec);
+    const vagues = $$('.respiration-vague', sec), consigne = $('[data-respiration-consigne]', sec);
+    const compte = $('[data-respiration-compte]', sec), fin = $('[data-respiration-fin]', sec);
+    if (!bouton || !liquide || !gsap) return;
+    const BAS = 652, HAUT = 486, REPOS = 618;
+    const etat = { n: REPOS, actif: false };
+    const poser = () => liquide.setAttribute('transform', `translate(0 ${etat.n.toFixed(2)})`);
+    let tl = null;
+    const arreter = (fini) => {
+      if (tl) tl.kill(); tl = null; etat.actif = false;
+      bouton.setAttribute('aria-pressed', 'false'); bouton.textContent = bouton.dataset.commencer;
+      consigne.textContent = consigne.dataset.pret; compte.textContent = '';
+      gsap.to(etat, { n: REPOS, duration: 1.2, ease: 'sine.inOut', onUpdate: poser });
+      if (fini && fin) { fin.hidden = false; gsap.fromTo(fin, { y: 10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6 }); }
+    };
+    bouton.addEventListener('click', () => {
+      if (etat.actif) { arreter(false); return; }
+      etat.actif = true; if (fin) fin.hidden = true;
+      bouton.setAttribute('aria-pressed', 'true'); bouton.textContent = bouton.dataset.arreter;
+      tl = gsap.timeline({ onComplete: () => arreter(true) });
+      for (let k = 1; k <= 5; k++) {
+        tl.call(() => { consigne.textContent = consigne.dataset.inspirez; compte.textContent = compte.dataset.modele.replace('{n}', k); })
+          .to(etat, { n: HAUT, duration: 4, ease: 'sine.inOut', onUpdate: poser })
+          .call(() => { consigne.textContent = consigne.dataset.soufflez; })
+          .to(etat, { n: BAS, duration: 6, ease: 'sine.inOut', onUpdate: poser });
+      }
+    });
+    /* Vagues qui glissent (toujours), petite respiration du niveau au repos. */
+    boucle(sec, (dt, t) => {
+      vagues.forEach((v, i) => { v.style.transform = `translateX(${(((t * (i ? 18 : 26)) % 140)).toFixed(2)}px)`; });
+      if (!etat.actif && !gsap.isTweening(etat)) { etat.n = REPOS + Math.sin(t * 1.2) * 7; poser(); }
+    });
+  });
+}
+
+/* Retour physique à l'envoi (formulaires simulés) : une goutte tombe dans le bouton, son onde confirme. */
+function retourEnvoi() {
+  $$('[data-formulaire]').forEach((f) => f.addEventListener('submit', () => {
+    setTimeout(() => {
+      const msg = $('[data-message-envoi]', f), b = $('[type="submit"]', f);
+      if (!msg || msg.hidden || !b || b.querySelector('.envoi-goutte')) return;
+      const g = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      g.setAttribute('viewBox', '17 461 140 214'); g.setAttribute('class', 'envoi-goutte'); g.setAttribute('aria-hidden', 'true');
+      g.innerHTML = `<path fill="#C61C63" d="${$('.appel-goutte path, .goutte path')?.getAttribute('d') || ''}"/>`;
+      b.appendChild(g);
+      if (gsap) gsap.fromTo(g, { y: -40, opacity: 0 }, { y: 30, opacity: 1, duration: 0.5, ease: 'power2.in', onComplete: () => { g.remove(); b.classList.add('envoi-ok'); } });
+      else b.classList.add('envoi-ok');
+    }, 0);
+  }));
+}
+
 /* Intro : les cinq gouttes du logo tombent, une onde s'ouvre, le nom apparaît, puis le logo rejoint l'objet de la page. */
 function intro() {
   const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
@@ -290,13 +323,16 @@ function intro() {
 demarrer({
   preparer() {
     ondes();
-    surface();
+    eau();
     quatrePrincipes();
     noteGouttes();
     etymologie();
     suiteOuvertures();
     devis();
     planOndes();
+    selecteur();
+    respirer();
+    retourEnvoi();
   },
   jouer() {
     if (!gsap) return null;

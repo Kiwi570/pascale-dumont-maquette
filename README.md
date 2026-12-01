@@ -9,14 +9,14 @@ Adresse de la maquette : https://pascale-dumont-maquette.vercel.app
 
 | Page | Adresse | Contenu |
 |---|---|---|
-| Accueil | `/` | Portrait dans une goutte, domaines, quatre façons de commencer, citation sur l'eau, quatre principes, Pascale, cabinet, tarifs et avis, appel final |
-| Qui suis-je | `/qui-suis-je` | Parcours en frise, approche, formation et déontologie, cabinet |
-| La sophrologie | `/la-sophrologie` | Sôs · Phren · Logos, trois outils, pour qui, domaines, questions |
+| Accueil | `/` | Portrait dans une goutte avec note et appel offert, sélecteur « Qu'est-ce qui vous amène ? », Pascale, quatre principes, « Une minute avec la goutte », citation sur une eau WebGL, cabinet, tarifs, avis et façons de commencer, appel final |
+| Qui suis-je | `/qui-suis-je` | Parcours en frise, phrase de Pascale en très grand et approche, formation et déontologie |
+| La sophrologie | `/la-sophrologie` | Sôs · Phren · Logos, trois outils, respiration guidée, pour qui, domaines, questions |
 | Entreprises | `/entreprises` | Quatre enjeux, trois formats, demande de devis en trois étapes (simulée) |
 | Tarifs & rendez-vous | `/tarifs-rendez-vous` | Tous les tarifs, conditions, réserver en trois temps, formulaire de contact (simulé), plan indicatif |
 | 404 | `/404` | Page introuvable |
 
-Pages du site actuel non reprises en v1 (disponibles en v2) : Blog (4 articles), pages séparées Mon approche, Mon cabinet, Ma formation, Rôle et moyens, Pour les particuliers (leur contenu est regroupé dans Qui suis-je et La sophrologie), Contact séparé (regroupé dans Tarifs & rendez-vous).
+Pages du site actuel non reprises (disponibles dans une prochaine version) : Blog (4 articles), pages séparées Mon approche, Mon cabinet, Ma formation, Rôle et moyens, Pour les particuliers (leur contenu est regroupé dans Qui suis-je et La sophrologie), Contact séparé (regroupé dans Tarifs & rendez-vous).
 
 ## Fiche : ce que la cliente doit fournir
 
@@ -34,7 +34,10 @@ Pages du site actuel non reprises en v1 (disponibles en v2) : Blog (4 articles),
 - **Durée et nombre de séances d'un accompagnement** : non publiés ; la FAQ dit « construit sur mesure » (La sophrologie).
 - **Tarifs entreprises** : sur devis uniquement (Entreprises).
 - **Avis** : seul l'avis d'Aline Regnier (Google, cité sur son site) est repris mot pour mot, avec la note 5/5 sur 47 avis relevée sur Resalib en décembre 2026 (à mettre à jour).
-- **Photos** : les photos de banque d'images (Pexels) du site actuel ne sont pas reprises ; une photo de Pascale en séance ou du cabinet sous un autre angle serait bienvenue.
+- **Photos** : les photos de banque d'images (Pexels) du site actuel ne sont pas reprises. Une demi-journée de photos (Pascale en séance, le cabinet à la lumière du jour, l'entrée, des détails) remplacerait le bois flotté et les illustrations générées.
+- **Avis** : 3 à 5 avis réels supplémentaires, avec l'accord de leurs auteurs, pour les faire défiler à côté de la note.
+- **Déroulé d'une première séance** et nombre de séances habituel, pour une section « Comment se passe une séance ».
+- **Entreprises** : une référence ou un exemple de programme.
 
 ### Points relevés sur le site actuel
 
@@ -57,5 +60,6 @@ Pages du site actuel non reprises en v1 (disponibles en v2) : Blog (4 articles),
 
 - Textes : `donnees/textes/fr.json` et `donnees/*.json` ; pages : `source/pages/*.mjs` ; style : `assets/css/site.css` ; effets : `assets/js/site.js`.
 - Régénérer les pages : `node outils/generer.mjs` (ne jamais modifier les `.html` à la main).
+- Module de la bibliothèque : `assets/js/modules/eau-qui-refracte.js` (copie du module, branchée par `assets/js/modules/pont.js` ; OGL dans `assets/vendor/`). Deux retouches propres à ce projet, signalées dans le fichier : démarrage découpé (ImageBitmap, texture lue de haut en bas) et garde-fou sur 8 images.
 - Images : `plan-images.json`, puis le pipeline de la bibliothèque des maquettes (`produire.mjs`, `partage.mjs`).
 - Audit : `node _audit/audit.mjs` (standard), `--complet` pour la version finale.

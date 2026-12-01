@@ -1,6 +1,25 @@
 {
   "siteActuel": "www.pascaledumontsophrologue.fr",
-  "pagesTypes": ["/", "/qui-suis-je", "/la-sophrologie", "/entreprises", "/tarifs-rendez-vous"],
-  "effets": ["ondes", "surface", "quatre-principes", "etymologie", "bandeau-qui", "ouverture-entreprise", "goutte-prix", "plan-ondes"],
-  "grille": { "dispenses": {} }
+  "pagesTypes": [
+    "/",
+    "/qui-suis-je",
+    "/la-sophrologie",
+    "/entreprises",
+    "/tarifs-rendez-vous"
+  ],
+  "effets": [
+    "ondes",
+    "eau-refraction",
+    "quatre-principes",
+    "respiration-goutte",
+    "selecteur-besoins",
+    "etymologie",
+    "bandeau-qui",
+    "ouverture-entreprise",
+    "goutte-prix",
+    "plan-ondes"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
 }

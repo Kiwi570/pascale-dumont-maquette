@@ -17,7 +17,7 @@ export default (c) => html`
       <h1 class="ouv-titre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">${c.tb('entreprises.ouverture.titre')}</span></span></h1>
       <p class="masque-ecran-tres-bas ouv" data-anime="gsap">${c.t('entreprises.ouverture.texte')}</p>
       <p class="ouv-actions ouv" data-anime="gsap"><a class="bouton" href="#devis" data-action-principale data-sans-transition>${c.t('entreprises.ouverture.action')}</a> <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p>
-      <p class="info-cle ouv" data-info-cle data-anime="gsap">${goutte('sarcelle')}<span>${c.t('entreprises.ouverture.info')}</span></p>
+      <p class="info-cle ouv" data-info-cle data-anime="gsap"><span>${c.t('entreprises.ouverture.info')}</span></p>
     </div>
   </div>
 </section>
@@ -29,7 +29,7 @@ export default (c) => html`
       <h2 data-anime="lignes">${c.tb('entreprises.enjeux.titre')}</h2>
     </div>
     <ol class="enjeux-liste" data-anime="cascade">
-      ${[1, 2, 3, 4].map((i) => html`<li><span class="enjeu-n">${String(i).padStart(2, '0')}</span>${goutte(['magenta', 'sarcelle', 'sable', 'taupe'][i - 1])}<h3>${c.t(`entreprises.enjeux.e${i}`)}</h3></li>`)}
+      ${[1, 2, 3, 4].map((i) => html`<li><span class="enjeu-n">${String(i).padStart(2, '0')}</span><h3>${c.t(`entreprises.enjeux.e${i}`)}</h3></li>`)}
     </ol>
   </div>
 </section>
@@ -41,7 +41,7 @@ export default (c) => html`
       <h2 data-anime="lignes">${c.tb('entreprises.formats.titre')}</h2>
     </div>
     <ul class="formats-grille" data-anime="cascade">${c.donnees.formats.map((f, i) => html`<li class="format" data-survol="incline">
-      <span class="format-gouttes" aria-hidden="true">${[0, 1, 2].slice(0, i === 0 ? 1 : 3).map((k) => goutte(['magenta', 'sarcelle', 'sable'][k]))}</span>
+      <span class="format-n" aria-hidden="true">${String(i + 1)}</span>
       <h3>${f.titre}</h3>
       <p class="format-detail">${f.detail}</p>
       <p>${f.texte}</p>
@@ -60,13 +60,13 @@ export default (c) => html`
         <p class="recap-titre">${c.t('entreprises.devis.recap')}</p>
         <dl>
           <div><dt>${c.t('entreprises.devis.q1')}</dt><dd data-recap-format>${c.t('entreprises.devis.recapVide')}</dd></div>
-          <div><dt>${c.t('entreprises.devis.effectif')}</dt><dd data-recap-effectif>12 ${c.t('entreprises.devis.personnes')}</dd></div>
+          <div><dt>${c.t('entreprises.devis.effectif')}</dt><dd data-recap-effectif data-unite="${c.s('entreprises.devis.personnes')}">12 ${c.t('entreprises.devis.personnes')}</dd></div>
           <div><dt>${c.t('entreprises.devis.theme')}</dt><dd data-recap-theme>${c.t('entreprises.devis.recapVide')}</dd></div>
         </dl>
         <p class="recap-note" data-recap-groupe hidden>${c.t('entreprises.devis.groupe')}</p>
       </aside>
     </div>
-    <form class="formulaire devis-form" data-formulaire data-etapes data-erreur-format="${c.s('entreprises.devis.erreurFormat')}" action="#" novalidate>
+    <form class="formulaire devis-form" data-formulaire data-grille="retour" data-etapes data-erreur-format="${c.s('entreprises.devis.erreurFormat')}" action="#" novalidate>
       <ol class="devis-etapes" aria-hidden="true"><li class="actif">1</li><li>2</li><li>3</li></ol>
       <fieldset class="etape" data-etape="1">
         <legend>${c.t('entreprises.devis.etape')} 1 ${c.t('entreprises.devis.sur')} · ${c.t('entreprises.devis.q1')}</legend>
@@ -99,7 +99,7 @@ export default (c) => html`
     <span class="appel-source">${goutte('magenta', 'goutte appel-goutte')}<svg class="ondes ondes--appel" viewBox="0 0 600 120" aria-hidden="true" data-effet="ondes" data-superpose><ellipse cx="300" cy="60" rx="150" ry="22"/><ellipse cx="300" cy="60" rx="150" ry="22"/><ellipse cx="300" cy="60" rx="150" ry="22"/><ellipse cx="300" cy="60" rx="150" ry="22"/></svg></span>
     <h2 data-anime="lignes">${c.tb('entreprises.appel.titre')}</h2>
     <p data-anime>${c.t('entreprises.appel.texte')}</p>
-    <p class="appel-actions" data-anime><a class="bouton" href="mailto:${c.site.contact.email}?subject=${encodeURIComponent(c.s('entreprises.appel.objet'))}">${c.t('entreprises.appel.email')}</a> <a class="bouton bouton--clair" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a></p>
+    <p class="appel-actions" data-anime><a class="bouton bouton-mail" href="mailto:${c.site.contact.email}?subject=${encodeURIComponent(c.s('entreprises.appel.objet'))}">${c.t('entreprises.appel.email')}</a> <a class="bouton bouton--clair" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appelOffert')}</a></p>
     <p class="appel-note">${c.t('commun.medical')}</p>
   </div>
 </section>
